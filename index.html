@@ -4,185 +4,424 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>HIM SNOW ROUTE | Himachal Tours</title>
+<meta name="description" content="Him Snow Route - Explore Shimla, Manali, Kinnaur and Spiti with professional Himachal tour and taxi services.">
+<title>HIM SNOW ROUTE | Himachal Tour & Travel</title>
+
 <style>
-*{box-sizing:border-box}
-body{margin:0;font-family:Arial,sans-serif;background:#f7f8f2;color:#14231f}
-header{padding:18px 5%;background:white;display:flex;justify-content:space-between;align-items:center}
-.logo{font-size:22px;font-weight:bold;color:#164b3b}
-nav a{margin-left:18px;text-decoration:none;color:#164b3b}
-.btn{display:inline-block;padding:13px 20px;border-radius:30px;background:#d8efb2;color:#164b3b;text-decoration:none;font-weight:bold;margin:8px 5px}
-.hero{padding:110px 7%;color:white;background:linear-gradient(90deg,#102d25dd,#102d2544),url('https://images.unsplash.com/photo-1626621341517-bbf3d9990a23?auto=format&fit=crop&w=1600&q=85') center/cover}
-.hero h1{font-size:55px;max-width:650px;margin:15px 0}
-.hero p{font-size:18px;max-width:550px}
-section{padding:65px 6%}
-h2{font-size:34px}
-.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
-.card{background:white;border-radius:17px;padding:22px;box-shadow:0 5px 20px #0001}
-.card h3{color:#164b3b}
-.card p{color:#62716b}
-.card details{margin-top:15px}
-.card summary{cursor:pointer;color:#164b3b;font-weight:bold}
-.card li{margin:8px 0}
-.card a{color:#164b3b;font-weight:bold}
-.why{background:#eaf1e8}
-.contact{background:#164b3b;color:white;text-align:center;padding:55px 20px}
-footer{background:#102d25;color:white;text-align:center;padding:25px}
-.float{position:fixed;right:15px;bottom:15px;display:grid;gap:10px}
-.float a{background:#20b86a;color:white;padding:15px;border-radius:50%;text-decoration:none;font-weight:bold}
-.float a:last-child{background:#164b3b}
-@media(max-width:800px){.grid{grid-template-columns:1fr 1fr}.hero h1{font-size:40px}nav{display:none}}
-@media(max-width:520px){.grid{grid-template-columns:1fr}.hero{padding:85px 6%}}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:Arial,sans-serif;background:#f7f9f7;color:#172c25;line-height:1.6}
+a{text-decoration:none}
+.container{width:92%;max-width:1180px;margin:auto}
+
+header{background:#fff;position:sticky;top:0;z-index:99;box-shadow:0 2px 15px #0001}
+.nav{height:75px;display:flex;align-items:center;justify-content:space-between;gap:15px}
+.logo{font-size:21px;font-weight:900;color:#164b3b}
+.logo span{color:#e5a94e}
+.navlinks{display:flex;gap:23px}
+.navlinks a{color:#233b30;font-size:14px;font-weight:bold}
+.navbtn{background:#164b3b;color:white;padding:11px 17px;border-radius:25px;font-weight:bold}
+
+.hero{
+min-height:620px;
+display:flex;align-items:center;
+background:linear-gradient(90deg,#0c281fe8,#0c281f55),
+url('https://images.unsplash.com/photo-1626621341517-bbf3d9990a23?auto=format&fit=crop&w=2000&q=85') center/cover;
+color:white
+}
+.hero-content{max-width:700px;padding:95px 0}
+.tag{color:#d8efb2;font-weight:bold;letter-spacing:2px;font-size:13px}
+.hero h1{font-size:clamp(42px,6vw,70px);line-height:1.08;margin:18px 0}
+.hero p{font-size:18px;color:#e2eee7;max-width:570px}
+.buttons{display:flex;gap:12px;flex-wrap:wrap;margin-top:25px}
+.btn{display:inline-block;padding:14px 23px;border-radius:30px;font-weight:bold;transition:.2s}
+.btn:hover{transform:translateY(-2px)}
+.green{background:#d8efb2;color:#164b3b}
+.white{border:1px solid white;color:white}
+.wa{background:#20b86a;color:white}
+.call{background:#164b3b;color:white}
+.hero-info{display:flex;gap:25px;flex-wrap:wrap;margin-top:38px;font-size:14px;color:#e1eee5}
+.hero-info span:before{content:"✓ ";color:#d8efb2;font-weight:bold}
+
+section{padding:75px 0}
+.heading{text-align:center;max-width:720px;margin:0 auto 40px}
+.heading small{color:#39805c;font-weight:bold;letter-spacing:2px}
+.heading h2{font-size:clamp(29px,4vw,42px);line-height:1.2;margin:10px 0}
+.heading p{color:#68776e}
+
+.tour-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.tour{background:white;border-radius:17px;overflow:hidden;border:1px solid #e4eae5;box-shadow:0 7px 25px #153b2810;display:flex;flex-direction:column}
+.tour-img{height:175px;background:linear-gradient(135deg,#164b3b,#8aaf91);display:flex;align-items:flex-end;padding:18px;color:white}
+.tour:nth-child(3n+2) .tour-img{background:linear-gradient(135deg,#244d6b,#8cabb6)}
+.tour:nth-child(3n) .tour-img{background:linear-gradient(135deg,#80604a,#c6a57d)}
+.tour-img h3{font-size:23px;line-height:1.2}
+.tour-body{padding:20px;display:flex;flex-direction:column;flex:1}
+.duration{font-size:12px;font-weight:bold;color:#45805a;text-transform:uppercase;letter-spacing:1px}
+.tour-body h3{font-size:19px;margin:7px 0}
+.tour-body p{font-size:14px;color:#69776f;margin-bottom:12px}
+.route{font-size:13px;color:#365e49;font-weight:bold;margin-bottom:15px}
+details{border-top:1px solid #e9eee9;padding-top:12px;margin-top:auto}
+summary{cursor:pointer;color:#164b3b;font-weight:bold;font-size:14px}
+details ul{padding-left:19px;margin-top:12px;color:#596960;font-size:13px}
+details li{margin:7px 0}
+.tour .btn{margin-top:17px;text-align:center;font-size:14px;padding:11px}
+
+.about{background:#eaf1e9}
+.about-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:17px}
+.about-card{background:white;border-radius:15px;padding:23px}
+.about-card .icon{font-size:29px}
+.about-card h3{font-size:17px;margin:9px 0}
+.about-card p{font-size:13px;color:#68776e}
+
+.since{background:#164b3b;color:white;text-align:center}
+.since h2{font-size:38px;margin:10px}
+.since p{color:#d8e7dc}
+.since strong{color:#d8efb2}
+
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.step{padding:25px;border:1px solid #e3eae4;border-radius:16px;background:white}
+.step small{color:#47815d;font-weight:bold}
+.step h3{margin:10px 0}
+.step p{color:#69776f;font-size:14px}
+
+.contact{background:#102f25;color:white}
+.contact-box{text-align:center;padding:45px 20px}
+.contact-box h2{font-size:clamp(30px,5vw,45px);margin:12px 0}
+.contact-box p{color:#d1e1d5}
+.contact-number{font-size:26px;font-weight:bold;margin:15px}
+
+footer{background:#0b211a;color:white;padding:35px 0}
+.footer-inner{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+footer p{font-size:13px;color:#c0d1c5}
+footer a{color:white}
+.footer-brand{font-size:20px;font-weight:bold;margin-bottom:8px}
+.copyright{text-align:center;border-top:1px solid #ffffff20;padding-top:18px;margin-top:25px;color:#b9cbbf;font-size:13px}
+
+.floating{position:fixed;right:17px;bottom:18px;z-index:100;display:flex;flex-direction:column;gap:10px}
+.floating a{height:53px;width:53px;border-radius:50%;display:grid;place-items:center;color:white;font-size:23px;box-shadow:0 5px 16px #0003}
+.float-wa{background:#20b86a}
+.float-call{background:#164b3b}
+
+@media(max-width:850px){
+.tour-grid{grid-template-columns:repeat(2,1fr)}
+.about-grid{grid-template-columns:repeat(2,1fr)}
+.navlinks{display:none}
+}
+@media(max-width:560px){
+.tour-grid,.steps{grid-template-columns:1fr}
+.hero{min-height:570px}
+.hero-content{padding:75px 0}
+.hero h1{font-size:43px}
+.about-grid{grid-template-columns:repeat(2,1fr)}
+.about-card{padding:15px}
+section{padding:55px 0}
+}
 </style>
 </head>
+
 <body>
 
 <header>
-<div class="logo">❄ HIM SNOW ROUTE</div>
-<nav>
+<div class="container nav">
+<a href="#" class="logo">❄ HIM SNOW ROUTE</a>
+<nav class="navlinks">
 <a href="#tours">Tours</a>
-<a href="#why">About</a>
+<a href="#about">About Us</a>
 <a href="#contact">Contact</a>
 </nav>
+<a class="navbtn" href="tel:+917018176861">Call Now</a>
+</div>
 </header>
 
 <div class="hero">
-<h4>EXPLORE HIMACHAL WITH LOCAL CARE</h4>
-<h1>Mountains Calling. We'll Take You There.</h1>
-<p>Explore Shimla, Manali, Kinnaur and Spiti with comfortable taxi travel and customised tour packages.</p>
-<a class="btn" href="#tours">Explore Tour Packages</a>
-<a class="btn" href="tel:+917018176861">Call Now</a>
+<div class="container">
+<div class="hero-content">
+<div class="tag">HIMACHAL TOUR & TRAVEL SERVICES</div>
+<h1>Discover The Beauty Of Himachal Pradesh</h1>
+<p>Explore the mountains, valleys and hidden destinations of Himachal with Him Snow Route. Your journey, our responsibility.</p>
+<div class="buttons">
+<a class="btn green" href="#tours">Explore Our Tours</a>
+<a class="btn white" href="https://wa.me/917018176861?text=Hello%20Him%20Snow%20Route%2C%20I%20want%20to%20plan%20a%20trip.">WhatsApp Us</a>
+</div>
+<div class="hero-info">
+<span>Since 2017</span>
+<span>Himachal Travel Specialists</span>
+<span>Custom Tour Planning</span>
+</div>
+</div>
+</div>
 </div>
 
 <section id="tours">
-<h2>Our 10 Himachal Tour Packages</h2>
-<p>Choose your favourite mountain destination.</p>
-<div class="grid">
-
-<div class="card">
-<h3>1. Shimla & Kufri</h3><p>3 Days Tour</p>
-<details><summary>View Itinerary</summary><ul>
-<li>Day 1: Shimla Mall Road, Ridge, Christ Church.</li>
-<li>Day 2: Kufri, Mashobra.</li>
-<li>Day 3: Naldehra and departure.</li></ul></details>
-<a href="https://wa.me/917018176861?text=Shimla%20tour%20enquiry">Book on WhatsApp →</a>
+<div class="container">
+<div class="heading">
+<small>EXPLORE HIMACHAL</small>
+<h2>Our Popular Tour Packages</h2>
+<p>Choose from our specially designed Himachal tour itineraries. Customisation available according to your travel dates.</p>
 </div>
 
-<div class="card">
-<h3>2. Manali Tour</h3><p>4 Days Tour</p>
-<details><summary>View Itinerary</summary><ul>
-<li>Day 1: Manali arrival, Hadimba Temple.</li>
-<li>Day 2: Solang Valley.</li>
-<li>Day 3: Naggar and Old Manali.</li>
-<li>Day 4: Departure.</li></ul></details>
-<a href="https://wa.me/917018176861?text=Manali%20tour%20enquiry">Book on WhatsApp →</a>
-</div>
+<div class="tour-grid">
 
-<div class="card">
-<h3>3. Shimla to Manali</h3><p>6 Days Tour</p>
-<details><summary>View Itinerary</summary><ul>
-<li>Day 1: Shimla arrival.</li><li>Day 2: Kufri sightseeing.</li>
-<li>Day 3: Shimla to Manali via Kullu.</li>
+<div class="tour">
+<div class="tour-img"><h3>Shimla & Kufri</h3></div>
+<div class="tour-body">
+<span class="duration">3 Days / 2 Nights</span>
+<h3>Shimla Short Holiday</h3>
+<p>Discover the Queen of Hills and beautiful surroundings.</p>
+<div class="route">Shimla • Kufri • Mashobra • Naldehra</div>
+<details><summary>View Day-wise Itinerary</summary><ul>
+<li>Day 1: Shimla arrival, Mall Road, Ridge and Christ Church.</li>
+<li>Day 2: Kufri, Mashobra and nearby sightseeing.</li>
+<li>Day 3: Naldehra and departure.</li>
+</ul></details>
+<a class="btn wa" href="https://wa.me/917018176861?text=I%20am%20interested%20in%20Shimla%20Kufri%20tour.">Enquire on WhatsApp</a>
+</div></div>
+
+<div class="tour">
+<div class="tour-img"><h3>Manali Tour</h3></div>
+<div class="tour-body">
+<span class="duration">4 Days / 3 Nights</span>
+<h3>Manali Mountain Holiday</h3>
+<p>Experience beautiful valleys and snow mountain views.</p>
+<div class="route">Manali • Solang • Naggar • Old Manali</div>
+<details><summary>View Day-wise Itinerary</summary><ul>
+<li>Day 1: Arrival, Hadimba Temple and Mall Road.</li>
+<li>Day 2: Solang Valley sightseeing.</li>
+<li>Day 3: Naggar Castle and Old Manali.</li>
+<li>Day 4: Leisure and departure.</li>
+</ul></details>
+<a class="btn wa" href="https://wa.me/917018176861?text=I%20am%20interested%20in%20Manali%20tour.">Enquire on WhatsApp</a>
+</div></div>
+
+<div class="tour">
+<div class="tour-img"><h3>Shimla to Manali</h3></div>
+<div class="tour-body">
+<span class="duration">6 Days / 5 Nights</span>
+<h3>Shimla Manali Road Trip</h3>
+<p>Explore two famous Himachal destinations in one trip.</p>
+<div class="route">Shimla • Kufri • Kullu • Manali</div>
+<details><summary>View Day-wise Itinerary</summary><ul>
+<li>Day 1: Shimla arrival and sightseeing.</li>
+<li>Day 2: Kufri and Naldehra.</li>
+<li>Day 3: Drive to Manali via Kullu.</li>
 <li>Day 4: Manali local sightseeing.</li>
-<li>Day 5: Solang Valley.</li><li>Day 6: Departure.</li></ul></details>
-<a href="https://wa.me/917018176861?text=Shimla%20Manali%20tour">Book on WhatsApp →</a>
-</div>
+<li>Day 5: Solang Valley.</li>
+<li>Day 6: Departure.</li>
+</ul></details>
+<a class="btn wa" href="https://wa.me/917018176861?text=I%20am%20interested%20in%20Shimla%20Manali%20tour.">Enquire on WhatsApp</a>
+</div></div>
 
-<div class="card">
-<h3>4. Kinnaur Valley</h3><p>6 Days Tour</p>
-<details><summary>View Itinerary</summary><ul>
-<li>Day 1: Shimla to Sarahan.</li><li>Day 2: Sarahan to Sangla.</li>
-<li>Day 3: Chitkul.</li><li>Day 4: Kalpa.</li>
-<li>Day 5: Kalpa sightseeing.</li><li>Day 6: Return to Shimla.</li></ul></details>
-<a href="https://wa.me/917018176861?text=Kinnaur%20tour">Book on WhatsApp →</a>
-</div>
+<div class="tour">
+<div class="tour-img"><h3>Kinnaur Valley</h3></div>
+<div class="tour-body">
+<span class="duration">6 Days / 5 Nights</span>
+<h3>Kinnaur Explorer</h3>
+<p>Enjoy Himalayan villages and spectacular mountain views.</p>
+<div class="route">Sarahan • Sangla • Chitkul • Kalpa</div>
+<details><summary>View Day-wise Itinerary</summary><ul>
+<li>Day 1: Shimla to Sarahan.</li>
+<li>Day 2: Sarahan to Sangla.</li>
+<li>Day 3: Chitkul excursion.</li>
+<li>Day 4: Sangla to Kalpa.</li>
+<li>Day 5: Kalpa local sightseeing.</li>
+<li>Day 6: Return towards Shimla.</li>
+</ul></details>
+<a class="btn wa" href="https://wa.me/917018176861?text=I%20am%20interested%20in%20Kinnaur%20tour.">Enquire on WhatsApp</a>
+</div></div>
 
-<div class="card">
-<h3>5. Spiti Valley</h3><p>8 Days Tour</p>
-<details><summary>View Itinerary</summary><ul>
-<li>Day 1: Shimla to Sarahan.</li><li>Day 2: Kalpa.</li>
-<li>Day 3: Nako and Tabo.</li><li>Day 4: Kaza.</li>
-<li>Day 5: Key Monastery, Kibber.</li>
-<li>Day 6: Langza, Hikkim, Komic.</li>
-<li>Day 7: Kaza local.</li><li>Day 8: Return journey begins.</li></ul></details>
-<a href="https://wa.me/917018176861?text=Spiti%20tour">Book on WhatsApp →</a>
-</div>
+<div class="tour">
+<div class="tour-img"><h3>Spiti Valley</h3></div>
+<div class="tour-body">
+<span class="duration">8 Days / 7 Nights</span>
+<h3>Spiti Adventure</h3>
+<p>Discover the beautiful cold desert and Himalayan culture.</p>
+<div class="route">Shimla • Kalpa • Tabo • Kaza</div>
+<details><summary>View Day-wise Itinerary</summary><ul>
+<li>Day 1: Shimla to Sarahan.</li>
+<li>Day 2: Sarahan to Kalpa.</li>
+<li>Day 3: Kalpa to Tabo via Nako.</li>
+<li>Day 4: Tabo to Kaza.</li>
+<li>Day 5: Key Monastery and Kibber.</li>
+<li>Day 6: Langza, Hikkim and Komic.</li>
+<li>Day 7: Kaza local sightseeing.</li>
+<li>Day 8: Return journey begins.</li>
+</ul></details>
+<a class="btn wa" href="https://wa.me/917018176861?text=I%20am%20interested%20in%20Spiti%20tour.">Enquire on WhatsApp</a>
+</div></div>
 
-<div class="card">
-<h3>6. Kullu Manali</h3><p>5 Days Tour</p>
-<details><summary>View Itinerary</summary><ul>
-<li>Day 1: Kullu arrival.</li><li>Day 2: Naggar.</li>
-<li>Day 3: Manali sightseeing.</li><li>Day 4: Solang Valley.</li>
-<li>Day 5: Departure.</li></ul></details>
-<a href="https://wa.me/917018176861?text=Kullu%20Manali%20tour">Book on WhatsApp →</a>
-</div>
+<div class="tour">
+<div class="tour-img"><h3>Kullu Manali</h3></div>
+<div class="tour-body">
+<span class="duration">5 Days / 4 Nights</span>
+<h3>Kullu Manali Escape</h3>
+<p>Explore river valleys, temples and mountain landscapes.</p>
+<div class="route">Kullu • Naggar • Manali • Solang</div>
+<details><summary>View Day-wise Itinerary</summary><ul>
+<li>Day 1: Arrival in Kullu.</li>
+<li>Day 2: Naggar and Manali transfer.</li>
+<li>Day 3: Manali sightseeing.</li>
+<li>Day 4: Solang Valley.</li>
+<li>Day 5: Departure.</li>
+</ul></details>
+<a class="btn wa" href="https://wa.me/917018176861?text=I%20am%20interested%20in%20Kullu%20Manali%20tour.">Enquire on WhatsApp</a>
+</div></div>
 
-<div class="card">
-<h3>7. Chail & Mashobra</h3><p>3 Days Tour</p>
-<details><summary>View Itinerary</summary><ul>
+<div class="tour">
+<div class="tour-img"><h3>Chail & Mashobra</h3></div>
+<div class="tour-body">
+<span class="duration">3 Days / 2 Nights</span>
+<h3>Offbeat Shimla Holiday</h3>
+<p>Enjoy peaceful forests, beautiful views and quiet hill towns.</p>
+<div class="route">Shimla • Mashobra • Naldehra • Chail</div>
+<details><summary>View Day-wise Itinerary</summary><ul>
 <li>Day 1: Shimla and Mashobra.</li>
-<li>Day 2: Naldehra and Chail.</li>
-<li>Day 3: Chail sightseeing and departure.</li></ul></details>
-<a href="https://wa.me/917018176861?text=Chail%20tour">Book on WhatsApp →</a>
-</div>
+<li>Day 2: Naldehra and Chail sightseeing.</li>
+<li>Day 3: Chail and departure.</li>
+</ul></details>
+<a class="btn wa" href="https://wa.me/917018176861?text=I%20am%20interested%20in%20Chail%20Mashobra%20tour.">Enquire on WhatsApp</a>
+</div></div>
 
-<div class="card">
-<h3>8. Jibhi & Tirthan</h3><p>4 Days Tour</p>
-<details><summary>View Itinerary</summary><ul>
-<li>Day 1: Jibhi waterfall.</li><li>Day 2: Jalori Pass.</li>
-<li>Day 3: Tirthan Valley.</li><li>Day 4: Departure.</li></ul></details>
-<a href="https://wa.me/917018176861?text=Jibhi%20tour">Book on WhatsApp →</a>
-</div>
+<div class="tour">
+<div class="tour-img"><h3>Jibhi & Tirthan</h3></div>
+<div class="tour-body">
+<span class="duration">4 Days / 3 Nights</span>
+<h3>Jibhi Tirthan Valley</h3>
+<p>A peaceful escape among forests, rivers and waterfalls.</p>
+<div class="route">Jibhi • Jalori Pass • Tirthan</div>
+<details><summary>View Day-wise Itinerary</summary><ul>
+<li>Day 1: Jibhi arrival and waterfall.</li>
+<li>Day 2: Jalori Pass and Serolsar Lake trek.</li>
+<li>Day 3: Tirthan Valley sightseeing.</li>
+<li>Day 4: Departure.</li>
+</ul></details>
+<a class="btn wa" href="https://wa.me/917018176861?text=I%20am%20interested%20in%20Jibhi%20tour.">Enquire on WhatsApp</a>
+</div></div>
 
-<div class="card">
-<h3>9. Dalhousie & Khajjiar</h3><p>5 Days Tour</p>
-<details><summary>View Itinerary</summary><ul>
-<li>Day 1: Dalhousie arrival.</li><li>Day 2: Khajjiar.</li>
-<li>Day 3: Chamba sightseeing.</li><li>Day 4: Dalhousie local.</li>
-<li>Day 5: Departure.</li></ul></details>
-<a href="https://wa.me/917018176861?text=Dalhousie%20tour">Book on WhatsApp →</a>
-</div>
+<div class="tour">
+<div class="tour-img"><h3>Dalhousie</h3></div>
+<div class="tour-body">
+<span class="duration">5 Days / 4 Nights</span>
+<h3>Dalhousie Khajjiar</h3>
+<p>Explore beautiful meadows, pine forests and heritage sites.</p>
+<div class="route">Dalhousie • Khajjiar • Chamba</div>
+<details><summary>View Day-wise Itinerary</summary><ul>
+<li>Day 1: Dalhousie arrival.</li>
+<li>Day 2: Khajjiar sightseeing.</li>
+<li>Day 3: Chamba local sightseeing.</li>
+<li>Day 4: Dalhousie local exploration.</li>
+<li>Day 5: Departure.</li>
+</ul></details>
+<a class="btn wa" href="https://wa.me/917018176861?text=I%20am%20interested%20in%20Dalhousie%20tour.">Enquire on WhatsApp</a>
+</div></div>
 
-<div class="card">
-<h3>10. Himachal Grand Tour</h3><p>10 Days Tour</p>
-<details><summary>View Itinerary</summary><ul>
-<li>Day 1: Shimla.</li><li>Day 2: Kufri.</li>
-<li>Day 3: Sarahan.</li><li>Day 4: Sangla.</li>
-<li>Day 5: Chitkul.</li><li>Day 6: Kalpa.</li>
-<li>Day 7: Kullu.</li><li>Day 8: Naggar.</li>
-<li>Day 9: Manali.</li><li>Day 10: Departure plan.</li></ul></details>
-<a href="https://wa.me/917018176861?text=Himachal%20Grand%20Tour">Book on WhatsApp →</a>
-</div>
+<div class="tour">
+<div class="tour-img"><h3>Himachal Grand Tour</h3></div>
+<div class="tour-body">
+<span class="duration">10 Days / 9 Nights</span>
+<h3>Best of Himachal</h3>
+<p>A longer road journey through famous Himalayan destinations.</p>
+<div class="route">Shimla • Kinnaur • Kullu • Manali</div>
+<details><summary>View Day-wise Itinerary</summary><ul>
+<li>Day 1: Shimla arrival.</li>
+<li>Day 2: Kufri and Naldehra.</li>
+<li>Day 3: Sarahan.</li>
+<li>Day 4: Sangla.</li>
+<li>Day 5: Chitkul.</li>
+<li>Day 6: Kalpa.</li>
+<li>Day 7: Drive towards Kullu.</li>
+<li>Day 8: Kullu and Naggar.</li>
+<li>Day 9: Manali sightseeing.</li>
+<li>Day 10: Departure plan.</li>
+</ul></details>
+<a class="btn wa" href="https://wa.me/917018176861?text=I%20am%20interested%20in%20Himachal%20Grand%20Tour.">Enquire on WhatsApp</a>
+</div></div>
 
+</div>
 </div>
 </section>
 
-<section class="why" id="why">
-<h2>Why Choose HIM SNOW ROUTE?</h2>
-<div class="grid">
-<div class="card"><h3>🚕 Taxi Service</h3><p>Comfortable travel across Himachal.</p></div>
-<div class="card"><h3>🏔️ Local Routes</h3><p>Discover beautiful mountain destinations.</p></div>
-<div class="card"><h3>🗺️ Custom Tours</h3><p>Trips planned around your schedule.</p></div>
+<section class="about" id="about">
+<div class="container">
+<div class="heading">
+<small>WHY TRAVEL WITH US</small>
+<h2>Your Himachal Journey Matters</h2>
+<p>We help you plan memorable mountain journeys with personal attention and flexible travel arrangements.</p>
+</div>
+<div class="about-grid">
+<div class="about-card"><div class="icon">🚕</div><h3>Taxi Services</h3><p>Comfortable taxi travel for sightseeing and transfers.</p></div>
+<div class="about-card"><div class="icon">🏔️</div><h3>Local Knowledge</h3><p>Discover popular routes and beautiful destinations.</p></div>
+<div class="about-card"><div class="icon">🗺️</div><h3>Custom Packages</h3><p>Flexible tours according to your travel plans.</p></div>
+<div class="about-card"><div class="icon">🤝</div><h3>Personal Support</h3><p>Direct contact for your travel enquiries.</p></div>
+</div>
+</div>
+</section>
+
+<section class="since">
+<div class="container">
+<div class="tag">OUR JOURNEY</div>
+<h2>HIM SNOW ROUTE</h2>
+<h2><strong>Since 2017</strong></h2>
+<p>Creating memorable journeys across the beautiful mountains of Himachal Pradesh.</p>
+</div>
+</section>
+
+<section>
+<div class="container">
+<div class="heading">
+<small>PLAN YOUR JOURNEY</small>
+<h2>How To Book Your Trip</h2>
+</div>
+<div class="steps">
+<div class="step"><small>STEP 01</small><h3>Contact Us</h3><p>Share your travel dates, pickup location and number of travellers.</p></div>
+<div class="step"><small>STEP 02</small><h3>Get Your Plan</h3><p>Discuss your destination, itinerary and travel requirements.</p></div>
+<div class="step"><small>STEP 03</small><h3>Start Your Journey</h3><p>Confirm your arrangements and enjoy your Himachal trip.</p></div>
+</div>
 </div>
 </section>
 
 <section class="contact" id="contact">
-<h2>Let's Plan Your Himachal Trip!</h2>
-<p>Call or WhatsApp us today.</p>
-<h2>70181 76861</h2>
-<a class="btn" href="https://wa.me/917018176861?text=Hello%20Him%20Snow%20Route">WhatsApp Now</a>
-<a class="btn" href="tel:+917018176861">Call Now</a>
+<div class="container contact-box">
+<div class="tag">LET'S PLAN YOUR NEXT TRIP</div>
+<h2>Ready To Explore Himachal?</h2>
+<p>Contact Him Snow Route for tour packages, taxi bookings and customised travel plans.</p>
+<div class="contact-number">70181 76861</div>
+<div class="buttons" style="justify-content:center">
+<a class="btn wa" href="https://wa.me/917018176861?text=Hello%20Him%20Snow%20Route%2C%20I%20want%20to%20plan%20a%20trip.">WhatsApp Now</a>
+<a class="btn green" href="tel:+917018176861">Call Now</a>
+</div>
+</div>
 </section>
 
 <footer>
-<h3>❄ HIM SNOW ROUTE</h3>
+<div class="container">
+<div class="footer-inner">
+<div>
+<div class="footer-brand">❄ HIM SNOW ROUTE</div>
 <p>Discover Himachal. Travel with a smile.</p>
+<p>Since 2017</p>
+</div>
+<div>
+<strong>Quick Links</strong>
+<p><a href="#tours">Tour Packages</a></p>
+<p><a href="#about">About Us</a></p>
+<p><a href="#contact">Contact Us</a></p>
+</div>
+<div>
+<strong>Contact Details</strong>
 <p>Shimla, Himachal Pradesh</p>
+<p><a href="tel:+917018176861">Call: 70181 76861</a></p>
+<p><a href="https://wa.me/917018176861">WhatsApp Us</a></p>
+</div>
+</div>
+<div class="copyright">
+© HIM SNOW ROUTE · Since 2017 · All Rights Reserved
+</div>
+</div>
 </footer>
 
-<div class="float">
-<a href="https://wa.me/917018176861">W</a>
-<a href="tel:+917018176861">☎</a>
+<div class="floating">
+<a class="float-wa" aria-label="WhatsApp" href="https://wa.me/917018176861">W</a>
+<a class="float-call" aria-label="Call" href="tel:+917018176861">☎</a>
 </div>
 
 </body>
