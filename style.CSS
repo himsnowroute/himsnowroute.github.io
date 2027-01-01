@@ -1,0 +1,333 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #f5f8fc;
+  color: #183044;
+  line-height: 1.6;
+}
+
+header {
+  background: #092b40;
+  color: white;
+  padding: 16px 5%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.logo {
+  font-size: 23px;
+  font-weight: 900;
+}
+
+.logo span {
+  color: #61d5e6;
+}
+
+nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 18px;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: bold;
+}
+
+nav a:hover {
+  color: #61d5e6;
+}
+
+.hero {
+  min-height: 520px;
+  padding: 85px 7%;
+  display: flex;
+  align-items: center;
+  color: white;
+  background: linear-gradient(90deg, #061e32dd, #061e3240),
+  url("https://images.unsplash.com/photo-1626621341517-bbf3d9990a23?auto=format&fit=crop&w=1600&q=85") center/cover;
+}
+
+.hero-content {
+  max-width: 700px;
+}
+
+.tag {
+  display: inline-block;
+  background: #079b9b;
+  padding: 7px 15px;
+  border-radius: 30px;
+  font-size: 13px;
+  margin-bottom: 18px;
+}
+
+.hero h1 {
+  font-size: clamp(36px, 6vw, 60px);
+  line-height: 1.15;
+  margin-bottom: 18px;
+}
+
+.hero p {
+  font-size: 18px;
+  margin-bottom: 24px;
+}
+
+.btn {
+  display: inline-block;
+  text-decoration: none;
+  padding: 14px 23px;
+  border-radius: 8px;
+  font-weight: bold;
+  margin: 5px;
+  text-align: center;
+}
+
+.call {
+  background: #0878d1;
+  color: white;
+}
+
+.whatsapp {
+  background: #16b85c;
+  color: white;
+}
+
+section {
+  padding: 60px 6%;
+}
+
+.section-title {
+  text-align: center;
+  font-size: 32px;
+  color: #10364d;
+  margin-bottom: 10px;
+}
+
+.subtitle {
+  text-align: center;
+  color: #687989;
+  margin-bottom: 35px;
+}
+
+.features,
+.packages {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 22px;
+}
+
+.feature,
+.card {
+  background: white;
+  border-radius: 13px;
+  overflow: hidden;
+  box-shadow: 0 5px 20px #102c4015;
+}
+
+.feature {
+  text-align: center;
+  padding: 25px;
+}
+
+.feature strong {
+  display: block;
+  color: #10516a;
+  font-size: 18px;
+  margin: 8px;
+}
+
+.card img {
+  width: 100%;
+  height: 190px;
+  object-fit: cover;
+}
+
+.card-content {
+  padding: 20px;
+}
+
+.card h3 {
+  font-size: 20px;
+  color: #123c52;
+}
+
+.days {
+  color: #687989;
+  font-size: 14px;
+}
+
+.price {
+  color: #07935c;
+  font-size: 24px;
+  font-weight: 900;
+  margin-top: 12px;
+}
+
+.small {
+  color: #778695;
+  font-size: 12px;
+}
+
+.card .btn {
+  display: block;
+  margin: 14px 0 0;
+}
+
+.about {
+  background: #e9f3f7;
+}
+
+.about-box {
+  max-width: 850px;
+  margin: auto;
+  text-align: center;
+}
+
+.about-box p {
+  margin: 15px 0;
+  color: #526576;
+}
+
+.contact {
+  background: #092b40;
+  color: white;
+  text-align: center;
+}
+
+.contact .section-title {
+  color: white;
+}
+
+.contact p {
+  margin: 12px;
+}
+
+.contact-buttons {
+  margin: 25px auto;
+}
+
+.contact-buttons .btn {
+  font-size: 19px;
+  padding: 17px 27px;
+}
+
+footer {
+  background: #061c2a;
+  color: #d4e2eb;
+  text-align: center;
+  padding: 22px;
+  font-size: 13px;
+}
+
+.float {
+  position: fixed;
+  right: 12px;
+  bottom: 15px;
+  z-index: 99;
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+}
+
+.float a {
+  padding: 13px 17px;
+  border-radius: 35px;
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+  box-shadow: 0 3px 12px #0004;
+}
+
+.float .fc {
+  background: #0878d1;
+}
+
+.float .fw {
+  background: #16b85c;
+}
+
+.pagination {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin-top: 35px;
+}
+
+.pagination a {
+  background: #0b4963;
+  color: white;
+  padding: 12px 20px;
+  border-radius: 7px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.pagination a:hover {
+  background: #0878d1;
+}
+
+.itinerary {
+  background: #f0f6fa;
+  border-radius: 9px;
+  padding: 15px;
+  margin-top: 15px;
+}
+
+.itinerary h4 {
+  color: #10516a;
+  margin-bottom: 8px;
+}
+
+@media(max-width:600px) {
+  header {
+    justify-content: center;
+    text-align: center;
+  }
+
+  nav {
+    justify-content: center;
+    gap: 12px;
+  }
+
+  .hero {
+    min-height: 460px;
+    padding: 60px 6%;
+  }
+
+  .hero p {
+    font-size: 16px;
+  }
+
+  section {
+    padding: 45px 5%;
+  }
+
+  .section-title {
+    font-size: 27px;
+  }
+
+  .contact-buttons .btn {
+    display: block;
+  }
+
+  .float a {
+    font-size: 12px;
+    padding: 11px 13px;
+  }
+}
