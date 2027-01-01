@@ -4,75 +4,291 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>HIM SNOW ROUTE | Himachal Tours Since 2017</title>
-<link rel="stylesheet" href="style.css">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="HIM SNOW ROUTE - Himachal tour packages, Shimla, Manali, Kinnaur and Spiti. Travel service since 2017.">
+<title>HIM SNOW ROUTE | Himachal Tour & Travel Since 2017</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:Arial,sans-serif;color:#233344;background:#f5f8fb;line-height:1.65}
+a{text-decoration:none}
+header{background:#08283c;color:white;padding:17px 6%;display:flex;align-items:center;justify-content:space-between;gap:15px;position:sticky;top:0;z-index:100;box-shadow:0 4px 15px #0002}
+.logo{font-size:22px;font-weight:900;letter-spacing:1px}
+.logo span{color:#51d5e8}
+nav{display:flex;gap:20px;flex-wrap:wrap}
+nav a{color:white;font-size:14px;font-weight:bold}
+nav a:hover{color:#51d5e8}
+.hero{min-height:570px;padding:80px 7%;display:flex;align-items:center;color:white;background:linear-gradient(90deg,#041d30eF,#041d3060),url('https://images.unsplash.com/photo-1626621341517-bbf3d9990a23?auto=format&fit=crop&w=1800&q=85') center/cover}
+.hero-content{max-width:720px}
+.tag{display:inline-block;background:#0c8493;padding:8px 16px;border-radius:30px;font-size:12px;font-weight:bold;margin-bottom:20px}
+h1{font-size:clamp(38px,6vw,66px);line-height:1.12;margin-bottom:20px}
+.hero p{font-size:18px;color:#e6f2f8;margin-bottom:25px}
+.btn{display:inline-block;padding:15px 24px;border-radius:8px;font-weight:bold;margin:5px;text-align:center;transition:.2s}
+.btn:hover{transform:translateY(-3px)}
+.call{background:#087bd0;color:white}
+.whatsapp{background:#13ae5c;color:white}
+section{padding:65px 6%}
+.heading{text-align:center;font-size:34px;color:#0a344b;margin-bottom:10px}
+.sub{text-align:center;color:#71818e;margin-bottom:35px}
+.features{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:20px;max-width:1150px;margin:auto}
+.feature{background:white;padding:25px 18px;border-radius:12px;text-align:center;box-shadow:0 5px 20px #12304010;border-bottom:3px solid #38c7d9}
+.feature b{display:block;color:#0b3b52;font-size:18px;margin:8px}
+.packages{display:grid;grid-template-columns:repeat(auto-fit,minmax(255px,1fr));gap:22px;max-width:1250px;margin:auto}
+.card{background:white;border-radius:13px;overflow:hidden;box-shadow:0 5px 22px #12304016;transition:.25s}
+.card:hover{transform:translateY(-5px)}
+.card img{width:100%;height:190px;object-fit:cover;display:block}
+.card-content{padding:20px}
+.card h3{font-size:19px;color:#0b3449;margin-bottom:4px}
+.days{font-size:13px;color:#738493}
+.price{font-size:25px;color:#078c58;font-weight:900;margin-top:12px}
+.small{font-size:12px;color:#788895}
+.card details{margin-top:14px;border-top:1px solid #e7edf1;padding-top:10px}
+.card summary{font-weight:bold;color:#126b87;cursor:pointer}
+.card details p{font-size:13px;margin-top:9px;color:#586b79}
+.card .btn{display:block;margin:14px 0 0}
+.about{background:#e8f3f7}
+.about-box{max-width:850px;margin:auto;text-align:center}
+.about-box p{margin:14px;color:#526777}
+.contact{background:#092b40;color:white;text-align:center}
+.contact .heading{color:white}
+.contact p{margin:12px}
+.contact-buttons{margin:24px auto}
+.contact-buttons .btn{font-size:18px;padding:17px 25px}
+.faq{max-width:850px;margin:auto}
+.faq details{background:white;padding:17px 20px;margin:12px 0;border-radius:9px;box-shadow:0 3px 12px #0001}
+.faq summary{font-weight:bold;cursor:pointer;color:#103e55}
+.faq p{margin-top:10px;color:#627381}
+footer{background:#061b29;color:#c9d9e2;text-align:center;padding:23px;font-size:13px}
+.float{position:fixed;right:12px;bottom:15px;display:flex;flex-direction:column;gap:9px;z-index:150}
+.float a{color:white;padding:12px 16px;border-radius:30px;font-size:13px;font-weight:bold;box-shadow:0 4px 12px #0004}
+.fc{background:#087bd0}.fw{background:#13ae5c}
+@media(max-width:650px){
+header{justify-content:center;flex-direction:column;padding:13px 4%}
+nav{justify-content:center;gap:12px}
+nav a{font-size:12px}
+.hero{min-height:490px;padding:60px 6%}
+.hero p{font-size:16px}
+section{padding:48px 5%}
+.heading{font-size:28px}
+.packages{grid-template-columns:1fr}
+.card img{height:210px}
+.contact-buttons .btn{display:block}
+}
+</style>
 </head>
 <body>
+
 <header>
 <div class="logo">HIM <span>SNOW ROUTE</span></div>
 <nav>
-<a href="index.html">Home</a>
-<a href="packages.html">Tour Packages</a>
-<a href="about.html">About Us</a>
-<a href="contact.html">Contact</a>
+<a href="#home">Home</a>
+<a href="#packages">Packages</a>
+<a href="#about">About</a>
+<a href="#contact">Contact</a>
 </nav>
 </header>
 
-<div class="hero">
+<div class="hero" id="home">
 <div class="hero-content">
 <div class="tag">HIMACHAL TRAVEL SERVICE · SINCE 2017</div>
-<h1>Discover The Beauty Of Himachal Pradesh</h1>
-<p>Explore Shimla, Manali, Kinnaur and Spiti with comfortable travel and memorable experiences.</p>
+<h1>Discover The Magic Of Himachal Pradesh</h1>
+<p>Explore beautiful mountains, peaceful valleys and unforgettable destinations with HIM SNOW ROUTE.</p>
 <a class="btn call" href="tel:+917018176861">☎ CALL NOW</a>
-<a class="btn whatsapp" href="https://wa.me/917018176861?text=Hello%20Him%20Snow%20Route" target="_blank">WhatsApp Us</a>
+<a class="btn whatsapp" href="https://wa.me/917018176861?text=Hello%20HIM%20SNOW%20ROUTE%2C%20I%20want%20tour%20details." target="_blank">WhatsApp Booking</a>
 </div>
 </div>
 
 <section>
-<h2 class="section-title">Welcome To HIM SNOW ROUTE</h2>
-<p class="subtitle">Your trusted Himachal travel partner since 2017.</p>
+<h2 class="heading">Welcome To HIM SNOW ROUTE</h2>
+<p class="sub">Your Himachal travel partner since 2017.</p>
 <div class="features">
-<div class="feature">🚕<strong>Comfortable Taxi</strong>Convenient travel experience</div>
-<div class="feature">🏔️<strong>Beautiful Destinations</strong>Explore Himachal Pradesh</div>
-<div class="feature">⭐<strong>Since 2017</strong>Travel service experience</div>
-<div class="feature">🤝<strong>Personal Support</strong>Direct booking assistance</div>
+<div class="feature">🚕<b>Comfortable Taxi</b>Convenient mountain travel</div>
+<div class="feature">🏔️<b>Beautiful Destinations</b>Explore Himachal Pradesh</div>
+<div class="feature">⭐<b>Since 2017</b>Travel service experience</div>
+<div class="feature">🤝<b>Personal Support</b>Direct booking assistance</div>
+</div>
+</section>
+
+<section id="packages">
+<h2 class="heading">Our Himachal Tour Packages</h2>
+<p class="sub">15 exciting mountain tours. Estimated total package prices for 4 persons.</p>
+<div class="packages">
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1597074866923-dc0589150358?auto=format&fit=crop&w=800&q=80" alt="Shimla">
+<div class="card-content">
+<h3>1. Shimla – Kufri Tour</h3><div class="days">3 Days / 2 Nights</div>
+<div class="price">₹23,999</div><div class="small">Estimated total for 4 persons</div>
+<details><summary>View Day-wise Itinerary</summary><p>Day 1: Arrive Shimla, Ridge, Mall Road.<br>Day 2: Kufri, Green Valley, Jakhoo Temple.<br>Day 3: Breakfast and departure.</p></details>
+<a class="btn whatsapp" href="https://wa.me/917018176861?text=Shimla%20Kufri%20tour%20enquiry">Book on WhatsApp</a>
+</div></div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1626621341517-bbf3d9990a23?auto=format&fit=crop&w=800&q=80" alt="Manali">
+<div class="card-content">
+<h3>2. Manali Tour</h3><div class="days">4 Days / 3 Nights</div>
+<div class="price">₹31,999</div><div class="small">Estimated total for 4 persons</div>
+<details><summary>View Day-wise Itinerary</summary><p>Day 1: Manali arrival and Mall Road.<br>Day 2: Solang Valley and Atal Tunnel area, subject to access.<br>Day 3: Hadimba Temple and Vashisht.<br>Day 4: Departure.</p></details>
+<a class="btn whatsapp" href="https://wa.me/917018176861?text=Manali%20tour%20enquiry">Book on WhatsApp</a>
+</div></div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1501785888041-af3ef285b470?auto=format&fit=crop&w=800&q=80" alt="Shimla Manali">
+<div class="card-content">
+<h3>3. Shimla – Manali</h3><div class="days">6 Days / 5 Nights</div>
+<div class="price">₹47,999</div><div class="small">Estimated total for 4 persons</div>
+<details><summary>View Day-wise Itinerary</summary><p>Day 1: Shimla arrival.<br>Day 2: Kufri sightseeing.<br>Day 3: Manali transfer.<br>Day 4: Solang Valley.<br>Day 5: Manali local sightseeing.<br>Day 6: Departure.</p></details>
+<a class="btn whatsapp" href="https://wa.me/917018176861?text=Shimla%20Manali%20tour%20enquiry">Book on WhatsApp</a>
+</div></div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=800&q=80" alt="Kinnaur">
+<div class="card-content">
+<h3>4. Kinnaur – Kalpa</h3><div class="days">6 Days / 5 Nights</div>
+<div class="price">₹55,999</div><div class="small">Estimated total for 4 persons</div>
+<details><summary>View Day-wise Itinerary</summary><p>Day 1: Shimla to Sarahan.<br>Day 2: Sarahan to Sangla.<br>Day 3: Chitkul sightseeing.<br>Day 4: Kalpa transfer.<br>Day 5: Kalpa and Roghi.<br>Day 6: Return journey.</p></details>
+<a class="btn whatsapp" href="https://wa.me/917018176861?text=Kinnaur%20Kalpa%20tour%20enquiry">Book on WhatsApp</a>
+</div></div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=800&q=80" alt="Spiti">
+<div class="card-content">
+<h3>5. Spiti Valley Adventure</h3><div class="days">8 Days / 7 Nights</div>
+<div class="price">₹79,999</div><div class="small">Estimated total for 4 persons</div>
+<details><summary>View Day-wise Itinerary</summary><p>Day 1: Shimla to Kalpa.<br>Day 2: Kalpa to Tabo.<br>Day 3: Tabo to Kaza.<br>Day 4: Key Monastery and Kibber.<br>Day 5: Langza, Hikkim, Komic.<br>Day 6: Kaza local sightseeing.<br>Day 7: Return journey.<br>Day 8: Departure.</p></details>
+<a class="btn whatsapp" href="https://wa.me/917018176861?text=Spiti%20Valley%20tour%20enquiry">Book on WhatsApp</a>
+</div></div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1470770841072-f978cf4d019e?auto=format&fit=crop&w=800&q=80" alt="Kullu Manali">
+<div class="card-content">
+<h3>6. Kullu – Manali</h3><div class="days">5 Days / 4 Nights</div>
+<div class="price">₹39,999</div><div class="small">Estimated total for 4 persons</div>
+<details><summary>View Day-wise Itinerary</summary><p>Day 1: Manali arrival.<br>Day 2: Solang Valley.<br>Day 3: Kullu valley sightseeing.<br>Day 4: Manali local sightseeing.<br>Day 5: Departure.</p></details>
+<a class="btn whatsapp" href="https://wa.me/917018176861?text=Kullu%20Manali%20tour%20enquiry">Book on WhatsApp</a>
+</div></div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1448375240586-882707db888b?auto=format&fit=crop&w=800&q=80" alt="Chail">
+<div class="card-content">
+<h3>7. Chail – Mashobra</h3><div class="days">3 Days / 2 Nights</div>
+<div class="price">₹27,999</div><div class="small">Estimated total for 4 persons</div>
+<details><summary>View Day-wise Itinerary</summary><p>Day 1: Shimla arrival.<br>Day 2: Chail Palace and Mashobra.<br>Day 3: Naldehra and departure.</p></details>
+<a class="btn whatsapp" href="https://wa.me/917018176861?text=Chail%20Mashobra%20tour%20enquiry">Book on WhatsApp</a>
+</div></div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1472396961693-142e6e269027?auto=format&fit=crop&w=800&q=80" alt="Jibhi">
+<div class="card-content">
+<h3>8. Jibhi – Tirthan Valley</h3><div class="days">4 Days / 3 Nights</div>
+<div class="price">₹35,999</div><div class="small">Estimated total for 4 persons</div>
+<details><summary>View Day-wise Itinerary</summary><p>Day 1: Jibhi arrival.<br>Day 2: Jibhi waterfall and village.<br>Day 3: Tirthan Valley exploration.<br>Day 4: Departure.</p></details>
+<a class="btn whatsapp" href="https://wa.me/917018176861?text=Jibhi%20Tirthan%20tour%20enquiry">Book on WhatsApp</a>
+</div></div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1500534623283-312aade485b7?auto=format&fit=crop&w=800&q=80" alt="Dalhousie">
+<div class="card-content">
+<h3>9. Dalhousie – Khajjiar</h3><div class="days">5 Days / 4 Nights</div>
+<div class="price">₹43,999</div><div class="small">Estimated total for 4 persons</div>
+<details><summary>View Day-wise Itinerary</summary><p>Day 1: Dalhousie arrival.<br>Day 2: Local sightseeing.<br>Day 3: Khajjiar excursion.<br>Day 4: Chamera Lake area.<br>Day 5: Departure.</p></details>
+<a class="btn whatsapp" href="https://wa.me/917018176861?text=Dalhousie%20Khajjiar%20tour%20enquiry">Book on WhatsApp</a>
+</div></div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1469474968028-56623f02e42e?auto=format&fit=crop&w=800&q=80" alt="Himachal">
+<div class="card-content">
+<h3>10. Himachal Grand Tour</h3><div class="days">10 Days / 9 Nights</div>
+<div class="price">₹99,999</div><div class="small">Estimated total for 4 persons</div>
+<details><summary>View Day-wise Itinerary</summary><p>Day 1: Shimla arrival.<br>Day 2: Kufri sightseeing.<br>Day 3: Manali transfer.<br>Day 4: Solang Valley.<br>Day 5: Kullu.<br>Day 6: Dharamshala transfer.<br>Day 7: Dharamshala sightseeing.<br>Day 8: Dalhousie.<br>Day 9: Khajjiar.<br>Day 10: Departure.</p></details>
+<a class="btn whatsapp" href="https://wa.me/917018176861?text=Himachal%20Grand%20Tour%20enquiry">Book on WhatsApp</a>
+</div></div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1518005020951-eccb494ad742?auto=format&fit=crop&w=800&q=80" alt="Shimla">
+<div class="card-content">
+<h3>11. Shimla Weekend</h3><div class="days">2 Days / 1 Night</div>
+<div class="price">₹17,999</div><div class="small">Estimated total for 4 persons</div>
+<details><summary>View Day-wise Itinerary</summary><p>Day 1: Shimla Mall Road and Ridge.<br>Day 2: Kufri sightseeing and departure.</p></details>
+<a class="btn whatsapp" href="https://wa.me/917018176861?text=Shimla%20Weekend%20tour">Book on WhatsApp</a>
+</div></div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1501785888041-af3ef285b470?auto=format&fit=crop&w=800&q=80" alt="Dharamshala">
+<div class="card-content">
+<h3>12. Dharamshala – McLeodganj</h3><div class="days">4 Days / 3 Nights</div>
+<div class="price">₹34,999</div><div class="small">Estimated total for 4 persons</div>
+<details><summary>View Day-wise Itinerary</summary><p>Day 1: Dharamshala arrival.<br>Day 2: McLeodganj and Bhagsu Nag.<br>Day 3: Dal Lake and local sightseeing.<br>Day 4: Departure.</p></details>
+<a class="btn whatsapp" href="https://wa.me/917018176861?text=Dharamshala%20tour">Book on WhatsApp</a>
+</div></div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=800&q=80" alt="Sangla">
+<div class="card-content">
+<h3>13. Sangla – Chitkul</h3><div class="days">5 Days / 4 Nights</div>
+<div class="price">₹46,999</div><div class="small">Estimated total for 4 persons</div>
+<details><summary>View Day-wise Itinerary</summary><p>Day 1: Shimla to Sarahan.<br>Day 2: Sarahan to Sangla.<br>Day 3: Chitkul visit.<br>Day 4: Sangla sightseeing.<br>Day 5: Return journey.</p></details>
+<a class="btn whatsapp" href="https://wa.me/917018176861?text=Sangla%20Chitkul%20tour">Book on WhatsApp</a>
+</div></div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1448375240586-882707db888b?auto=format&fit=crop&w=800&q=80" alt="Tirthan">
+<div class="card-content">
+<h3>14. Tirthan Nature Escape</h3><div class="days">3 Days / 2 Nights</div>
+<div class="price">₹26,999</div><div class="small">Estimated total for 4 persons</div>
+<details><summary>View Day-wise Itinerary</summary><p>Day 1: Tirthan arrival.<br>Day 2: Valley exploration and nature walk.<br>Day 3: Departure.</p></details>
+<a class="btn whatsapp" href="https://wa.me/917018176861?text=Tirthan%20tour">Book on WhatsApp</a>
+</div></div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1470770841072-f978cf4d019e?auto=format&fit=crop&w=800&q=80" alt="Kasauli">
+<div class="card-content">
+<h3>15. Kasauli – Solan</h3><div class="days">3 Days / 2 Nights</div>
+<div class="price">₹25,999</div><div class="small">Estimated total for 4 persons</div>
+<details><summary>View Day-wise Itinerary</summary><p>Day 1: Kasauli arrival.<br>Day 2: Mall Road and Gilbert Trail.<br>Day 3: Solan sightseeing and departure.</p></details>
+<a class="btn whatsapp" href="https://wa.me/917018176861?text=Kasauli%20Solan%20tour">Book on WhatsApp</a>
+</div></div>
+
+</div>
+</section>
+
+<section class="about" id="about">
+<div class="about-box">
+<h2 class="heading">About HIM SNOW ROUTE</h2>
+<p>Welcome to HIM SNOW ROUTE, your Himachal travel partner since 2017. We help travellers explore the beautiful mountains, valleys and destinations of Himachal Pradesh.</p>
+<p>From Shimla and Manali to Kinnaur and Spiti, contact us for taxi services and customized tour planning according to your travel dates.</p>
+<a class="btn call" href="tel:+917018176861">☎ Talk To Us</a>
 </div>
 </section>
 
 <section>
-<h2 class="section-title">Popular Tour Packages</h2>
-<p class="subtitle">Discover beautiful destinations with us.</p>
-<div class="packages">
-<div class="card"><img src="https://images.unsplash.com/photo-1597074866923-dc0589150358?auto=format&fit=crop&w=800&q=80" alt="Shimla"><div class="card-content"><h3>Shimla – Kufri</h3><div class="days">3 Days / 2 Nights</div><div class="price">₹23,999</div><div class="small">Estimated total for 4 persons</div><a class="btn whatsapp" href="https://wa.me/917018176861?text=Shimla%20Kufri%20tour">Enquire Now</a></div></div>
-<div class="card"><img src="https://images.unsplash.com/photo-1626621341517-bbf3d9990a23?auto=format&fit=crop&w=800&q=80" alt="Manali"><div class="card-content"><h3>Manali Tour</h3><div class="days">4 Days / 3 Nights</div><div class="price">₹31,999</div><div class="small">Estimated total for 4 persons</div><a class="btn whatsapp" href="https://wa.me/917018176861?text=Manali%20tour">Enquire Now</a></div></div>
-<div class="card"><img src="https://images.unsplash.com/photo-1501785888041-af3ef285b470?auto=format&fit=crop&w=800&q=80" alt="Shimla Manali"><div class="card-content"><h3>Shimla – Manali</h3><div class="days">6 Days / 5 Nights</div><div class="price">₹47,999</div><div class="small">Estimated total for 4 persons</div><a class="btn whatsapp" href="https://wa.me/917018176861?text=Shimla%20Manali%20tour">Enquire Now</a></div></div>
-</div>
-<div class="pagination"><a href="packages.html">VIEW ALL 15 TOUR PACKAGES →</a></div>
-</section>
-
-<section class="about">
-<div class="about-box">
-<h2 class="section-title">Explore Himachal With Us</h2>
-<p>From the beautiful hills of Shimla to the peaceful valleys of Spiti, plan your next mountain holiday with HIM SNOW ROUTE.</p>
-<a class="btn call" href="tel:+917018176861">☎ Call For Booking</a>
+<h2 class="heading">Frequently Asked Questions</h2>
+<p class="sub">Helpful information before booking your journey.</p>
+<div class="faq">
+<details><summary>Are these prices for four persons?</summary><p>Yes. Prices shown are indicative estimated total prices for a group of four. Please confirm the final quotation before booking.</p></details>
+<details><summary>Can I customize my tour?</summary><p>Yes. Contact us with your dates, destinations and requirements to discuss a customized trip.</p></details>
+<details><summary>Are meals and entry tickets included?</summary><p>Inclusions vary by quotation. Confirm hotel, meals, taxi, permits, entry tickets and activities before making payment.</p></details>
+<details><summary>Do mountain routes depend on weather?</summary><p>Yes. High-altitude destinations and mountain roads can be affected by weather, road conditions and permits.</p></details>
 </div>
 </section>
 
-<section class="contact">
-<h2 class="section-title">Ready For Your Himachal Trip?</h2>
-<p>Call or WhatsApp us for tour details and bookings.</p>
+<section class="contact" id="contact">
+<h2 class="heading">Ready For Your Himachal Trip?</h2>
+<p>Let's plan your next mountain holiday together.</p>
 <div class="contact-buttons">
 <a class="btn call" href="tel:+917018176861">☎ CALL NOW: 7018176861</a>
-<a class="btn whatsapp" href="https://wa.me/917018176861">WhatsApp Now</a>
+<a class="btn whatsapp" href="https://wa.me/917018176861?text=Hello%20HIM%20SNOW%20ROUTE%2C%20I%20want%20to%20plan%20a%20tour." target="_blank">WhatsApp Now</a>
 </div>
+<p><b>HIM SNOW ROUTE</b></p>
+<p>Shimla, Himachal Pradesh, India</p>
+<p>Travel Service Since 2017</p>
 </section>
 
 <div class="float">
-<a class="fc" href="tel:+917018176861">☎ Call</a>
-<a class="fw" href="https://wa.me/917018176861">WhatsApp</a>
+<a class="fc" href="tel:+917018176861">☎ CALL</a>
+<a class="fw" href="https://wa.me/917018176861" target="_blank">WhatsApp</a>
 </div>
+
 <footer>© 2017–2027 HIM SNOW ROUTE. All Rights Reserved.</footer>
 </body>
 </html>
-
