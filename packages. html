@@ -1,18 +1,63 @@
-<!DOCTYPE html><html><head><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Tour Packages Itinerary</title>
-<style>body{font-family:Arial;margin:0;background:#f4f7fb}header{background:#0b3d91;color:#fff;padding:15px;text-align:center}.card{background:#fff;margin:15px;padding:18px;border-radius:12px}.price{color:#d00;font-size:24px;font-weight:bold}.btn{display:block;background:#25D366;color:#fff;text-align:center;padding:14px;border-radius:10px;text-decoration:none;font-weight:bold}</style></head>
-<body><header><h2>Tour Itinerary</h2><a href="index.html" style="color:#fff">← Home</a></header>
 
-<div class="card" id="volvo"><h3>Shimla Manali Volvo 5N/6D</h3><p class="price">₹8,999/- Per Person</p>
-<p><b>Day 1:</b> Delhi se Volvo, Shimla pahucho<br><b>Day 2:</b> Kufri + Mall Road<br><b>Day 3:</b> Shimla se Manali<br><b>Day 4:</b> Solang Valley + Atal Tunnel<br><b>Day 5:</b> Manali Local - Hadimba, Vashisht<br><b>Day 6:</b> Manali se Delhi Volvo</p>
-<p>✅ Hotel ✅ Breakfast Dinner ✅ Volvo ✅ Sightseeing</p>
-<a class="btn" href="https://wa.me/91XXXXXXXXXX?text=Volvo%20Package%208999">Book on WhatsApp</a></div>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>15 Himachal Tour Packages | HIM SNOW ROUTE</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+<div class="logo">HIM <span>SNOW ROUTE</span></div>
+<nav>
+<a href="index.html">Home</a>
+<a href="packages.html">Tour Packages</a>
+<a href="about.html">About Us</a>
+<a href="contact.html">Contact</a>
+</nav>
+</header>
 
-<div class="card" id="honeymoon"><h3>Manali Honeymoon 3N/4D</h3>
-<p><b>Day 1:</b> Manali arrival, Mall Road<br><b>Day 2:</b> Solang Valley<br><b>Day 3:</b> Local + Candle Light Dinner<br><b>Day 4:</b> Checkout</p>
-<a class="btn" href="https://wa.me/91XXXXXXXXXX?text=Honeymoon%20Package">Book on WhatsApp</a></div>
+<section>
+<h1 class="section-title">Our Himachal Tour Packages</h1>
+<p class="subtitle">15 beautiful mountain holidays. Prices are indicative estimates for 4 persons.</p>
+<div class="packages">
 
-<div class="card" id="himachal"><h3>Complete Himachal 6N/7D</h3>
-<p><b>Day 1-2:</b> Shimla Kufri<br><b>Day 3-5:</b> Manali Solang Sissu<br><b>Day 6:</b> Kasol Manikaran<br><b>Day 7:</b> Delhi return</p>
-<a class="btn" href="https://wa.me/91XXXXXXXXXX?text=Himachal%20Package">Book on WhatsApp</a></div>
-</body></html>
+<div class="card"><img src="https://images.unsplash.com/photo-1597074866923-dc0589150358?auto=format&fit=crop&w=800&q=80" alt="Shimla"><div class="card-content"><h3>1. Shimla – Kufri</h3><div class="days">3 Days / 2 Nights</div><div class="price">₹23,999</div><p>Day 1: Shimla arrival, Mall Road, Ridge.<br>Day 2: Kufri, Green Valley, Jakhoo Temple.<br>Day 3: Breakfast and departure.</p><a class="btn whatsapp" href="https://wa.me/917018176861?text=Shimla%20Kufri%20package">Book Now</a></div></div>
+
+<div class="card"><img src="https://images.unsplash.com/photo-1626621341517-bbf3d9990a23?auto=format&fit=crop&w=800&q=80" alt="Manali"><div class="card-content"><h3>2. Manali Tour</h3><div class="days">4 Days / 3 Nights</div><div class="price">₹31,999</div><p>Day 1: Manali arrival and Mall Road.<br>Day 2: Solang Valley and Atal Tunnel area, subject to access.<br>Day 3: Hadimba Temple and Vashisht.<br>Day 4: Departure.</p><a class="btn whatsapp" href="https://wa.me/917018176861?text=Manali%20package">Book Now</a></div></div>
+
+<div class="card"><img src="https://images.unsplash.com/photo-1501785888041-af3ef285b470?auto=format&fit=crop&w=800&q=80" alt="Shimla Manali"><div class="card-content"><h3>3. Shimla – Manali</h3><div class="days">6 Days / 5 Nights</div><div class="price">₹47,999</div><p>Day 1: Shimla arrival.<br>Day 2: Kufri sightseeing.<br>Day 3: Transfer to Manali.<br>Day 4: Solang Valley.<br>Day 5: Local Manali sightseeing.<br>Day 6: Departure.</p><a class="btn whatsapp" href="https://wa.me/917018176861?text=Shimla%20Manali%20package">Book Now</a></div></div>
+
+<div class="card"><img src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=800&q=80" alt="Kinnaur"><div class="card-content"><h3>4. Kinnaur – Kalpa</h3><div class="days">6 Days / 5 Nights</div><div class="price">₹55,999</div><p>Day 1: Shimla to Sarahan.<br>Day 2: Sarahan to Sangla.<br>Day 3: Chitkul sightseeing.<br>Day 4: Kalpa transfer.<br>Day 5: Kalpa and Roghi.<br>Day 6: Return journey.</p><a class="btn whatsapp" href="https://wa.me/917018176861?text=Kinnaur%20Kalpa%20package">Book Now</a></div></div>
+
+<div class="card"><img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=800&q=80" alt="Spiti"><div class="card-content"><h3>5. Spiti Valley</h3><div class="days">8 Days / 7 Nights</div><div class="price">₹79,999</div><p>Day 1: Shimla to Kalpa.<br>Day 2: Kalpa to Tabo.<br>Day 3: Tabo to Kaza.<br>Day 4: Key Monastery and Kibber.<br>Day 5: Langza, Hikkim, Komic.<br>Day 6: Kaza local.<br>Day 7: Return journey.<br>Day 8: Departure.</p><a class="btn whatsapp" href="https://wa.me/917018176861?text=Spiti%20package">Book Now</a></div></div>
+
+<div class="card"><img src="https://images.unsplash.com/photo-1470770841072-f978cf4d019e?auto=format&fit=crop&w=800&q=80" alt="Kullu"><div class="card-content"><h3>6. Kullu – Manali</h3><div class="days">5 Days / 4 Nights</div><div class="price">₹39,999</div><p>Day 1: Manali arrival.<br>Day 2: Solang Valley.<br>Day 3: Kullu and river valley sightseeing.<br>Day 4: Manali local sightseeing.<br>Day 5: Departure.</p><a class="btn whatsapp" href="https://wa.me/917018176861?text=Kullu%20Manali%20package">Book Now</a></div></div>
+
+<div class="card"><img src="https://images.unsplash.com/photo-1448375240586-882707db888b?auto=format&fit=crop&w=800&q=80" alt="Chail"><div class="card-content"><h3>7. Chail – Mashobra</h3><div class="days">3 Days / 2 Nights</div><div class="price">₹27,999</div><p>Day 1: Shimla arrival.<br>Day 2: Chail Palace and Mashobra.<br>Day 3: Naldehra and departure.</p><a class="btn whatsapp" href="https://wa.me/917018176861?text=Chail%20Mashobra%20package">Book Now</a></div></div>
+
+<div class="card"><img src="https://images.unsplash.com/photo-1472396961693-142e6e269027?auto=format&fit=crop&w=800&q=80" alt="Jibhi"><div class="card-content"><h3>8. Jibhi – Tirthan</h3><div class="days">4 Days / 3 Nights</div><div class="price">₹35,999</div><p>Day 1: Jibhi arrival.<br>Day 2: Jibhi waterfall and village.<br>Day 3: Tirthan Valley and nature walk.<br>Day 4: Departure.</p><a class="btn whatsapp" href="https://wa.me/917018176861?text=Jibhi%20Tirthan%20package">Book Now</a></div></div>
+
+<div class="card"><img src="https://images.unsplash.com/photo-1500534623283-312aade485b7?auto=format&fit=crop&w=800&q=80" alt="Dalhousie"><div class="card-content"><h3>9. Dalhousie – Khajjiar</h3><div class="days">5 Days / 4 Nights</div><div class="price">₹43,999</div><p>Day 1: Dalhousie arrival.<br>Day 2: Local sightseeing.<br>Day 3: Khajjiar excursion.<br>Day 4: Chamera Lake area.<br>Day 5: Departure.</p><a class="btn whatsapp" href="https://wa.me/917018176861?text=Dalhousie%20Khajjiar%20package">Book Now</a></div></div>
+
+<div class="card"><img src="https://images.unsplash.com/photo-1469474968028-56623f02e42e?auto=format&fit=crop&w=800&q=80" alt="Grand Tour"><div class="card-content"><h3>10. Himachal Grand Tour</h3><div class="days">10 Days / 9 Nights</div><div class="price">₹99,999</div><p>Day 1: Shimla.<br>Day 2: Kufri.<br>Day 3: Manali transfer.<br>Day 4: Solang Valley.<br>Day 5: Kullu.<br>Day 6: Dharamshala transfer.<br>Day 7: Local sightseeing.<br>Day 8: Dalhousie.<br>Day 9: Khajjiar.<br>Day 10: Departure.</p><a class="btn whatsapp" href="https://wa.me/917018176861?text=Grand%20Himachal%20package">Book Now</a></div></div>
+
+<div class="card"><img src="https://images.unsplash.com/photo-1518005020951-eccb494ad742?auto=format&fit=crop&w=800&q=80" alt="Shimla"><div class="card-content"><h3>11. Shimla Weekend</h3><div class="days">2 Days / 1 Night</div><div class="price">₹17,999</div><p>Day 1: Shimla local sightseeing and Mall Road.<br>Day 2: Kufri visit and departure.</p><a class="btn whatsapp" href="https://wa.me/917018176861?text=Shimla%20Weekend%20package">Book Now</a></div></div>
+
+<div class="card"><img src="https://images.unsplash.com/photo-1501785888041-af3ef285b470?auto=format&fit=crop&w=800&q=80" alt="Dharamshala"><div class="card-content"><h3>12. Dharamshala – McLeodganj</h3><div class="days">4 Days / 3 Nights</div><div class="price">₹34,999</div><p>Day 1: Dharamshala arrival.<br>Day 2: McLeodganj and Bhagsu Nag.<br>Day 3: Dal Lake and local sightseeing.<br>Day 4: Departure.</p><a class="btn whatsapp" href="https://wa.me/917018176861?text=Dharamshala%20package">Book Now</a></div></div>
+
+<div class="card"><img src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=800&q=80" alt="Sangla"><div class="card-content"><h3>13. Sangla – Chitkul</h3><div class="days">5 Days / 4 Nights</div><div class="price">₹46,999</div><p>Day 1: Shimla to Sarahan.<br>Day 2: Sarahan to Sangla.<br>Day 3: Chitkul village.<br>Day 4: Sangla sightseeing.<br>Day 5: Return.</p><a class="btn whatsapp" href="https://wa.me/917018176861?text=Sangla%20Chitkul%20package">Book Now</a></div></div>
+
+<div class="card"><img src="https://images.unsplash.com/photo-1448375240586-882707db888b?auto=format&fit=crop&w=800&q=80" alt="Tirthan"><div class="card-content"><h3>14. Tirthan Nature Escape</h3><div class="days">3 Days / 2 Nights</div><div class="price">₹26,999</div><p>Day 1: Tirthan arrival.<br>Day 2: Great Himalayan National Park area and village exploration.<br>Day 3: Departure.</p><a class="btn whatsapp" href="https://wa.me/917018176861?text=Tirthan%20package">Book Now</a></div></div>
+
+<div class="card"><img src="https://images.unsplash.com/photo-1470770841072-f978cf4d019e?auto=format&fit=crop&w=800&q=80" alt="Kasauli"><div class="card-content"><h3>15. Kasauli – Solan</h3><div class="days">3 Days / 2 Nights</div><div class="price">₹25,999</div><p>Day 1: Kasauli arrival.<br>Day 2: Mall Road, Gilbert Trail and local sightseeing.<br>Day 3: Solan visit and departure.</p><a class="btn whatsapp" href="https://wa.me/917018176861?text=Kasauli%20package">Book Now</a></div></div>
+
+</div>
+<p class="subtitle">Prices are indicative estimates, not confirmed quotations. Hotel, taxi, meals, entry tickets and activities must be confirmed before booking. Routes depend on weather, road and permit conditions.</p>
+</section>
+
+<div class="float"><a class="fc" href="tel:+917018176861">☎ Call</a><a class="fw" href="https://wa.me/917018176861">WhatsApp</a></div>
+<footer>© 2017–2027 HIM SNOW ROUTE. All Rights Reserved.</footer>
+</body>
+</html>
