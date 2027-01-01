@@ -60,6 +60,10 @@ section{padding:65px 6%}
 .card .btn{display:flex;margin:13px 0 0}
 #moreTours{display:none}
 #moreTours.show{display:grid}
+.package-search{max-width:600px;margin:0 auto 28px;position:relative}
+.package-search input{width:100%;padding:17px 20px;border:2px solid #dce9e3;border-radius:12px;font-size:15px;outline:none;background:white;color:#18343a;box-shadow:0 5px 18px #00000008}
+.package-search input:focus{border-color:#07866a}
+#searchStatus{text-align:center;font-size:12px;color:#07866a;margin-top:8px}
 .view-more-wrap{text-align:center;margin:30px auto 0}
 #viewMore{border:0;cursor:pointer;background:#092f38;color:white;border-radius:9px;padding:16px 28px;font-size:14px;font-weight:bold}
 .price-note{max-width:1150px;margin:20px auto 0;background:#fff8e7;border:1px solid #f0dfb3;padding:13px;border-radius:9px;font-size:11px;color:#65552c}
@@ -83,7 +87,8 @@ footer{background:#061c23;color:#c3d2cf;text-align:center;padding:27px;font-size
 footer b{display:block;color:white;font-size:18px;margin-bottom:6px}
 .floatbar{display:none;position:fixed;bottom:12px;left:10px;right:10px;z-index:30;gap:9px}
 .floatbar a{flex:1;text-align:center;color:white;padding:13px 5px;border-radius:10px;font-size:13px;font-weight:bold;box-shadow:0 3px 12px #0003}
-.floatbar .call{background:#087bc0}.floatbar .wa{background:#0aa66c}
+.floatbar .call{background:#087bc0}
+.floatbar .wa{background:#0aa66c}
 .ai-launch{position:fixed;right:17px;bottom:24px;z-index:60;border:0;border-radius:40px;background:#e9bd62;color:#102e32;padding:14px 19px;font-size:14px;font-weight:900;box-shadow:0 6px 25px #0003;cursor:pointer}
 .ai-window{display:none;position:fixed;right:16px;bottom:88px;width:min(365px,calc(100% - 28px));height:470px;max-height:70vh;background:white;border-radius:17px;box-shadow:0 12px 50px #0004;z-index:61;overflow:hidden;flex-direction:column}
 .ai-window.open{display:flex}
@@ -134,10 +139,15 @@ footer{padding-bottom:85px}
 </style>
 </head>
 <body>
+
 <header>
 <a class="logo" href="#home">🏔 HIM <span>SNOW ROUTE</span></a>
 <nav>
-<a href="#home">Home</a><a href="#destinations">Places</a><a href="#packages">Packages</a><a href="#about">About</a><a href="#contact">Contact</a>
+<a href="#home">Home</a>
+<a href="#destinations">Places</a>
+<a href="#packages">Packages</a>
+<a href="#about">About</a>
+<a href="#contact">Contact</a>
 </nav>
 </header>
 
@@ -172,6 +182,12 @@ footer{padding-bottom:85px}
 
 <section class="packages-section" id="packages">
 <div class="heading"><small>OUR TRAVEL COLLECTION</small><h2>Choose Your Tour Package</h2><p>Explore our handpicked Himachal tour plans.</p></div>
+
+<div class="package-search">
+<input type="search" id="packageSearch" placeholder="🔍 Search Shimla, Manali, Spiti, Kinnaur..." aria-label="Search tour packages">
+<div id="searchStatus">Search your favourite Himachal tour</div>
+</div>
+
 <div class="packages" id="firstTours"></div>
 <div class="packages" id="moreTours" style="margin-top:20px"></div>
 <div class="view-more-wrap"><button id="viewMore" type="button">VIEW MORE TOURS ↓</button></div>
@@ -249,6 +265,7 @@ footer{padding-bottom:85px}
 
 <script>
 const phone="917018176861";
+
 const tours=[
 {name:"Shimla – Kufri Escape",days:"3 Days / 2 Nights",price:"₹12,999",img:"photo-1597074866923-dc0589150358",plan:"Day 1: Arrive Shimla, Ridge and Mall Road. Day 2: Kufri, Green Valley and Jakhoo Temple. Day 3: Breakfast and departure."},
 {name:"Manali Mountain Holiday",days:"4 Days / 3 Nights",price:"₹23,999",img:"photo-1626621341517-bbf3d9990a23",plan:"Day 1: Manali arrival and Mall Road. Day 2: Solang Valley and Atal Tunnel area, subject to access. Day 3: Hadimba Temple and Vashisht. Day 4: Departure."},
@@ -258,7 +275,7 @@ const tours=[
 {name:"Kullu – Manali Explorer",days:"5 Days / 4 Nights",price:"₹39,999",img:"photo-1470770841072-f978cf4d019e",plan:"Day 1: Manali arrival. Day 2: Solang Valley. Day 3: Kullu sightseeing. Day 4: Manali local sightseeing. Day 5: Departure."},
 {name:"Chail – Mashobra Retreat",days:"3 Days / 2 Nights",price:"₹19,999",img:"photo-1448375240586-882707db888b",plan:"Day 1: Shimla arrival. Day 2: Chail Palace and Mashobra. Day 3: Naldehra and departure."},
 {name:"Jibhi – Tirthan Valley",days:"4 Days / 3 Nights",price:"₹17,999",img:"photo-1472396961693-142e6e269027",plan:"Day 1: Jibhi arrival. Day 2: Jibhi waterfall and village. Day 3: Tirthan Valley exploration. Day 4: Departure."},
-{name:"Dalhousie – Khajjiar",days:"5 Days / 4 Nights",price:"₹31,999",img:"photo-1500534623283-312aade485b7",plan:"Day 1: Dalhousie arrival. Day 2: Local sightseeing. Day 3: Khajjiar excursion. Day 4: Chamera Lake area. Day 5: Departure."},
+{name:"Dalhousie – Khajjiar",days:"5 Days / 4 Nights",price:"₹31,999",img:"photo-1500530855697-b586d89ba3ee",plan:"Day 1: Dalhousie arrival. Day 2: Local sightseeing. Day 3: Khajjiar excursion. Day 4: Chamera Lake area. Day 5: Departure."},
 {name:"Himachal Grand Tour",days:"10 Days / 9 Nights",price:"₹74,999",img:"photo-1469474968028-56623f02e42e",plan:"Day 1: Shimla arrival. Day 2: Kufri. Day 3: Manali transfer. Day 4: Solang Valley. Day 5: Kullu. Day 6: Dharamshala. Day 7: Local sightseeing. Day 8: Dalhousie. Day 9: Khajjiar. Day 10: Departure."},
 {name:"Shimla Weekend Escape",days:"2 Days / 1 Night",price:"₹12,999",img:"photo-1518005020951-eccb494ad742",plan:"Day 1: Shimla Mall Road and Ridge. Day 2: Kufri sightseeing and departure."},
 {name:"Dharamshala – McLeodganj",days:"4 Days / 3 Nights",price:"₹24,999",img:"photo-1501785888041-af3ef285b470",plan:"Day 1: Dharamshala arrival. Day 2: McLeodganj and Bhagsu Nag. Day 3: Dal Lake and local sightseeing. Day 4: Departure."},
@@ -299,16 +316,12 @@ summary.textContent="VIEW DAY-WISE ITINERARY +";
 const plan=document.createElement("p");
 plan.textContent=t.plan;
 details.append(summary,plan);
-
-/* BOOK NOW opens WhatsApp with the selected package details */
 const link=document.createElement("a");
 link.className="btn green";
 link.textContent="BOOK NOW";
-const bookingMessage="Hello HIM SNOW ROUTE! I want to book this tour:\n\nPackage: "+t.name+"\nDuration: "+t.days+"\nDisplayed price: "+t.price+" (for 2 persons)\n\nPlease confirm availability, travel dates, inclusions and final booking amount.";
-link.href="https://wa.me/"+phone+"?text="+encodeURIComponent(bookingMessage);
+link.href="https://wa.me/"+phone+"?text="+encodeURIComponent("Hello HIM SNOW ROUTE! I want to book this tour:\n\nPackage: "+t.name+"\nDuration: "+t.days+"\nDisplayed price: "+t.price+" (for 2 persons)\n\nPlease confirm availability, travel dates, inclusions and final booking amount.");
 link.target="_blank";
 link.rel="noopener";
-
 body.append(title,duration,priceLine,details,link);
 card.append(image,body);
 return card;
@@ -316,14 +329,43 @@ return card;
 
 const first=document.getElementById("firstTours");
 const more=document.getElementById("moreTours");
-tours.forEach((tour,i)=>(i<5?first:more).appendChild(makeCard(tour,i)));
-
 const moreButton=document.getElementById("viewMore");
+const packageSearch=document.getElementById("packageSearch");
+const searchStatus=document.getElementById("searchStatus");
+
+function renderTours(){
+const query=packageSearch.value.trim().toLowerCase();
+const filtered=tours.filter(t=>
+t.name.toLowerCase().includes(query)||
+t.days.toLowerCase().includes(query)||
+t.price.toLowerCase().includes(query)||
+t.plan.toLowerCase().includes(query)
+);
+first.innerHTML="";
+more.innerHTML="";
+
+if(query){
+more.classList.remove("show");
+moreButton.style.display="none";
+filtered.forEach(t=>first.appendChild(makeCard(t,tours.indexOf(t))));
+searchStatus.textContent=filtered.length?filtered.length+" packages found":"Sorry! No matching package found.";
+return;
+}
+
+filtered.forEach((t,i)=>(i<5?first:more).appendChild(makeCard(t,i)));
+more.classList.remove("show");
+moreButton.style.display=filtered.length>5?"inline-block":"none";
+moreButton.textContent="VIEW MORE TOURS ↓";
+searchStatus.textContent="Search your favourite Himachal tour";
+}
+
+packageSearch.addEventListener("input",renderTours);
 moreButton.addEventListener("click",()=>{
 const opened=more.classList.toggle("show");
 moreButton.textContent=opened?"SHOW LESS ↑":"VIEW MORE TOURS ↓";
 if(opened)more.scrollIntoView({behavior:"smooth",block:"start"});
 });
+renderTours();
 
 const aiWindow=document.getElementById("aiWindow");
 const messages=document.getElementById("aiMessages");
@@ -337,6 +379,7 @@ el.textContent=text;
 messages.appendChild(el);
 messages.scrollTop=messages.scrollHeight;
 }
+
 function getReply(question){
 const q=question.toLowerCase();
 if(q.includes("shimla")&&q.includes("manali"))
@@ -357,18 +400,21 @@ if(q.includes("person")||q.includes("people")||q.includes("couple"))
 return "The website displays estimated total package prices for 2 persons. For a different group size, contact us for a revised quotation.";
 return "I can help with Shimla, Manali, Kinnaur, Spiti, package prices and itineraries. Tell me your destination or contact our team on WhatsApp for personal assistance.";
 }
+
 function askAI(question){
 const clean=question.trim();
 if(!clean)return;
 addMessage(clean,"user");
 addMessage(getReply(clean),"bot");
 }
+
 document.getElementById("aiForm").addEventListener("submit",e=>{
 e.preventDefault();
 const input=document.getElementById("aiInput");
 askAI(input.value);
 input.value="";
 });
+
 document.querySelectorAll(".quick button").forEach(button=>{
 button.addEventListener("click",()=>askAI(button.dataset.question));
 });
