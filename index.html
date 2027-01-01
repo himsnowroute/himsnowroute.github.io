@@ -4,338 +4,272 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="theme-color" content="#092b32">
-<title>HIM SNOW ROUTE | Himachal Tour & Travel</title>
+<title>HIM SNOW ROUTE | Himachal Tour Packages</title>
+<meta name="description" content="Explore Shimla, Manali, Kinnaur and Spiti with Him Snow Route. Book your Himachal tour today.">
 <style>
-*{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth}
-body{font-family:Arial,sans-serif;background:#fff;color:#18343a;line-height:1.6}
+:root{--green:#123d35;--gold:#e7ad55;--cream:#f7f6f1;--dark:#17231f}
+*{margin:0;padding:0;box-sizing:border-box;scroll-behavior:smooth}
+body{font-family:Arial,sans-serif;background:var(--cream);color:var(--dark)}
 a{text-decoration:none;color:inherit}
-button,input{font:inherit}
-header{height:76px;background:#082b32;color:#fff;display:flex;align-items:center;justify-content:space-between;padding:0 5%;position:sticky;top:0;z-index:100;box-shadow:0 4px 18px #0002}
-.logo{font-size:19px;font-weight:900;letter-spacing:1px;white-space:nowrap}
-.logo span{color:#e9bd62}
-.header-actions{display:flex;align-items:center;gap:10px}
-.head-btn{height:42px;width:44px;border:1px solid #ffffff45;background:#ffffff12;color:white;border-radius:9px;font-size:22px;cursor:pointer}
-.head-btn:hover{background:#e9bd62;color:#082b32}
-nav{display:flex;align-items:center;gap:22px}
-nav a{font-size:13px;font-weight:bold}
-nav a:hover{color:#e9bd62}
-.menu-panel{display:none;position:absolute;right:5%;top:68px;background:white;color:#16373b;min-width:190px;padding:10px;border-radius:12px;box-shadow:0 12px 35px #0003}
-.menu-panel.open{display:block}
-.menu-panel a{display:block;padding:10px 12px;border-radius:7px;font-size:13px;font-weight:bold}
-.menu-panel a:hover{background:#edf5f1;color:#07866a}
-.search-panel{display:none;position:absolute;top:76px;left:0;right:0;background:#fff;padding:16px 5%;box-shadow:0 10px 25px #0002}
-.search-panel.open{display:block}
-.search-row{display:flex;max-width:800px;margin:auto;gap:8px}
-.search-row input{width:100%;border:1px solid #cbdad5;border-radius:9px;padding:14px;font-size:14px;outline:none}
-.search-row button{border:0;border-radius:9px;background:#07866a;color:white;padding:0 18px;font-weight:bold}
-.hero{min-height:570px;padding:80px 7%;display:flex;align-items:center;color:white;background:linear-gradient(90deg,#061e27ed,#061e2770),url('https://images.unsplash.com/photo-1626621341517-bbf3d9990a23?auto=format&fit=crop&w=1800&q=85') center/cover}
-.hero-content{max-width:660px}
-.tag{display:inline-block;padding:8px 14px;border:1px solid #ffffff80;border-radius:30px;font-size:11px;letter-spacing:1.5px;margin-bottom:20px}
-.hero h1{font-size:clamp(42px,7vw,72px);line-height:1.08;margin-bottom:18px}
-.hero h1 span{color:#e9bd62}
-.hero p{font-size:16px;color:#e0e9e7;max-width:520px;margin-bottom:25px}
-.btn{display:inline-flex;align-items:center;justify-content:center;padding:14px 20px;border-radius:8px;font-size:13px;font-weight:bold;margin:4px;border:0;cursor:pointer}
-.gold{background:#e9bd62;color:#172c2b}
-.green{background:#0aa66c;color:white}
-.blue{background:#087bc0;color:white}
-.white{background:white;color:#092b32}
-section{padding:65px 6%}
-.heading{text-align:center;margin:0 auto 34px;max-width:700px}
-.heading small{color:#078575;font-weight:900;letter-spacing:2px}
-.heading h2{font-size:clamp(28px,4vw,39px);color:#092f38;line-height:1.2;margin:9px 0}
-.heading p{font-size:14px;color:#718287}
-.stats{display:grid;grid-template-columns:repeat(4,1fr);background:white;padding:25px 6%;gap:15px}
-.stat{text-align:center;border-right:1px solid #e4ece9}
-.stat:last-child{border:0}
-.stat b{display:block;color:#087e70;font-size:20px}
-.stat span{font-size:11px;color:#75858a}
-.destinations{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;max-width:1150px;margin:auto}
-.destination{height:175px;border-radius:12px;overflow:hidden;position:relative}
+button{cursor:pointer;font-family:inherit}
+header{height:76px;background:#fff;display:flex;align-items:center;justify-content:space-between;padding:0 6%;position:sticky;top:0;z-index:1000;box-shadow:0 3px 18px #00000012}
+.logo{font-size:21px;font-weight:900;color:var(--green);letter-spacing:1px}
+.logo span{color:var(--gold)}
+.actions{display:flex;gap:10px}
+.head-btn{border:0;background:var(--green);color:white;width:42px;height:42px;border-radius:50%;font-size:24px}
+nav{display:flex;gap:25px;font-size:14px;font-weight:bold}
+nav a:hover{color:#c78a35}
+.menu-panel,.search-panel{display:none;position:absolute;right:6%;top:68px;background:white;padding:18px;border-radius:12px;box-shadow:0 8px 30px #0002;min-width:210px}
+.menu-panel.open,.search-panel.open{display:block}
+.menu-panel a{display:block;padding:11px;border-bottom:1px solid #eee}
+.search-panel{left:6%;right:6%;padding:14px}
+.search-row{display:flex;gap:8px}
+.search-row input{flex:1;padding:14px;border:1px solid #ddd;border-radius:8px;font-size:15px;min-width:0}
+.search-row button{border:0;background:var(--green);color:#fff;padding:0 17px;border-radius:8px}
+.hero{min-height:590px;background:linear-gradient(90deg,#061d19c9,#061d1940),url('https://images.unsplash.com/photo-1626621341517-bbf3d9990a23?auto=format&fit=crop&w=2000&q=85') center/cover;display:flex;align-items:center;padding:70px 9%;color:white}
+.hero-content{max-width:680px}
+.eyebrow{color:#f4c779;letter-spacing:4px;font-size:13px;font-weight:bold;margin-bottom:18px}
+.hero h1{font-size:clamp(42px,7vw,76px);line-height:1.06;margin-bottom:20px}
+.hero p{font-size:18px;line-height:1.7;max-width:560px;color:#f0f0f0}
+.hero-buttons{display:flex;gap:13px;flex-wrap:wrap;margin-top:30px}
+.btn{display:inline-block;padding:15px 25px;border-radius:5px;font-weight:bold;border:0}
+.btn-gold{background:var(--gold);color:#17231f}
+.btn-white{background:white;color:var(--green)}
+.section{padding:75px 7%}
+.section-head{text-align:center;max-width:700px;margin:0 auto 38px}
+.kicker{color:#bd873d;font-size:12px;letter-spacing:3px;font-weight:bold;margin-bottom:12px}
+.section h2{font-size:clamp(29px,4vw,42px);color:var(--green);margin-bottom:12px}
+.section-head p{color:#68736e;line-height:1.7}
+.destinations{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.destination{height:260px;border-radius:12px;overflow:hidden;position:relative;color:white}
 .destination img{width:100%;height:100%;object-fit:cover;transition:.4s}
 .destination:hover img{transform:scale(1.08)}
-.destination:after{content:"";position:absolute;inset:0;background:linear-gradient(transparent,#061d25bd)}
-.destination b{position:absolute;bottom:13px;left:14px;color:white;z-index:1;font-size:18px}
-.packages-section{background:#edf4f1}
-.packages{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;max-width:1200px;margin:auto}
-.card{background:white;border-radius:14px;overflow:hidden;box-shadow:0 8px 25px #12382c12;display:flex;flex-direction:column;border:1px solid #e4ece8}
-.card img{width:100%;height:195px;object-fit:cover}
-.card-body{padding:18px;display:flex;flex-direction:column;flex:1}
-.card h3{font-size:18px;color:#0a3540}
-.duration{font-size:12px;color:#75858a;margin:4px 0 13px}
-.price-line{border-top:1px solid #e9efec;padding-top:12px;display:flex;justify-content:space-between;align-items:center;margin-top:auto}
-.price{font-size:25px;color:#07866a;font-weight:900}
-.price small{display:block;font-size:10px;color:#718287;font-weight:normal}
-.for-two{font-size:10px;color:#718287;text-align:right}
-.card details{border-top:1px solid #e9efec;margin-top:12px;padding-top:11px}
-.card summary{cursor:pointer;color:#078575;font-size:12px;font-weight:bold}
-.card details p{font-size:12px;color:#607176;margin-top:9px;line-height:1.9}
-.card .btn{display:flex;margin:13px 0 0;padding:13px}
-#moreTours{display:none}
-#moreTours.show{display:grid}
-.view-more-wrap{text-align:center;margin:30px auto 0}
-#viewMore{border:0;cursor:pointer;background:#092f38;color:white;border-radius:9px;padding:16px 28px;font-size:14px;font-weight:bold}
-.price-note{max-width:1150px;margin:20px auto 0;background:#fff8e7;border:1px solid #f0dfb3;padding:13px;border-radius:9px;font-size:11px;color:#65552c}
-.no-results{text-align:center;padding:25px;display:none;color:#667}
-.why{display:grid;grid-template-columns:repeat(4,1fr);gap:15px;max-width:1150px;margin:auto}
-.why article{background:white;border-radius:12px;padding:22px;box-shadow:0 5px 20px #00000008}
-.why strong{display:block;color:#092f38;margin:9px 0 5px}
-.why p{font-size:12px;color:#718287}
-.about{background:#092f38;color:white;display:grid;grid-template-columns:1fr 1fr;gap:35px;align-items:center}
-.about img{width:100%;height:320px;object-fit:cover;border-radius:14px}
-.about h2{font-size:36px;line-height:1.2;margin:10px 0 15px}
-.about p{font-size:14px;color:#c8d9d5;margin-bottom:13px}
-.faq{max-width:800px;margin:auto}
-.faq details{background:white;padding:16px 18px;border-radius:9px;margin:10px 0;box-shadow:0 3px 15px #00000008}
-.faq summary{font-weight:bold;cursor:pointer;font-size:14px;color:#092f38}
-.faq p{font-size:13px;color:#718287;margin-top:9px}
-.contact{background:#0b4243;color:white;text-align:center}
-.contact h2{font-size:34px;margin:8px}
-.contact p{color:#d1e2dd;font-size:14px}
-.contact-number{font-size:27px;font-weight:900;margin:15px}
-.contact .btn{padding:16px 25px;font-size:14px}
-footer{background:#061c23;color:#c3d2cf;text-align:center;padding:27px;font-size:12px}
-footer b{display:block;color:white;font-size:19px;margin-bottom:6px}
-.floatbar{display:none;position:fixed;bottom:12px;left:10px;right:10px;z-index:90;gap:9px}
-.floatbar a{flex:1;text-align:center;color:white;padding:14px 5px;border-radius:10px;font-size:14px;font-weight:bold;box-shadow:0 3px 12px #0003}
-.floatbar .call{background:#087bc0}.floatbar .wa{background:#0aa66c}
-@media(max-width:850px){
- .packages{grid-template-columns:repeat(2,1fr)}
- .why{grid-template-columns:repeat(2,1fr)}
- nav{display:none}
-}
-@media(max-width:600px){
- header{height:66px;padding:0 4%;gap:5px}
- .logo{font-size:15px}
- .header-actions{gap:6px}
- .head-btn{width:39px;height:39px}
- .search-panel{top:66px}
- .hero{min-height:510px;padding:55px 6%;background-position:58% center}
- .hero h1{font-size:45px}
- .hero p{font-size:14px}
- section{padding:50px 5%}
- .stats{grid-template-columns:repeat(2,1fr);gap:17px}
- .stat:nth-child(2){border:0}
- .destinations{grid-template-columns:repeat(2,1fr);gap:9px}
- .destination{height:135px}
- .destination b{font-size:14px}
- .packages{grid-template-columns:1fr;gap:16px}
- .card img{height:210px}
- .why{gap:10px}
- .why article{padding:15px}
- .about{grid-template-columns:1fr}
- .about img{height:220px}
- .about h2{font-size:30px}
- .floatbar{display:flex}
- footer{padding-bottom:85px}
-}
+.destination:after{content:"";position:absolute;inset:0;background:linear-gradient(transparent,#071d1bd9)}
+.destination h3{position:absolute;bottom:22px;left:20px;z-index:1;font-size:23px}
+.destination span{display:block;font-size:12px;font-weight:normal;margin-top:5px}
+.packages-section{background:#fff}
+.package-tools{display:flex;justify-content:space-between;align-items:center;gap:15px;margin-bottom:25px;flex-wrap:wrap}
+.package-tools input{padding:13px 16px;border:1px solid #ddd;border-radius:8px;width:min(100%,330px);font-size:14px}
+.tour-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.tour-card{border:1px solid #e9e9e4;border-radius:12px;overflow:hidden;background:#fff;box-shadow:0 5px 20px #00000008;transition:.25s}
+.tour-card:hover{transform:translateY(-5px);box-shadow:0 12px 30px #00000013}
+.tour-card img{width:100%;height:220px;object-fit:cover}
+.tour-body{padding:20px}
+.tag{font-size:11px;color:#a87530;font-weight:bold;letter-spacing:1px}
+.tour-body h3{font-size:21px;color:var(--green);margin:9px 0}
+.meta{color:#78817c;font-size:13px;margin-bottom:15px}
+.price{font-size:25px;color:var(--green);font-weight:900}
+.price small{font-size:12px;color:#78817c;font-weight:normal}
+.tour-body p{font-size:13px;line-height:1.65;color:#68736e;margin:13px 0}
+.itinerary{border-top:1px solid #eee;margin-top:14px;padding-top:13px}
+.itinerary summary{font-size:13px;font-weight:bold;color:var(--green);cursor:pointer}
+.itinerary ul{padding:12px 0 0 18px;color:#65716b;font-size:12px;line-height:1.8}
+.book-btn{display:block;text-align:center;background:var(--green);color:white;padding:13px;border-radius:5px;font-size:13px;font-weight:bold;margin-top:17px}
+.book-btn:hover{background:#1e5b4e}
+.view-wrap{text-align:center;margin-top:35px}
+.view-btn{background:var(--gold);color:#17231f;border:0;padding:15px 35px;border-radius:5px;font-weight:bold}
+.features{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;margin-top:35px}
+.feature{background:white;padding:25px;border-radius:10px;text-align:center}
+.feature b{display:block;color:var(--green);font-size:18px;margin:10px 0}
+.feature p{font-size:13px;color:#758078;line-height:1.6}
+.about{display:grid;grid-template-columns:1fr 1fr;gap:45px;align-items:center}
+.about img{width:100%;height:390px;object-fit:cover;border-radius:12px}
+.about p{color:#68736e;line-height:1.9;margin:15px 0}
+.about ul{padding-left:20px;line-height:2;color:#4c6258}
+.faq{max-width:850px;margin:auto}
+.faq details{padding:18px;background:white;margin:10px 0;border-radius:8px}
+.faq summary{font-weight:bold;color:var(--green);cursor:pointer}
+.faq p{color:#69756e;line-height:1.7;padding-top:12px}
+.contact{background:var(--green);color:white;text-align:center}
+.contact h2{color:white}
+.contact p{color:#d8e1dc;line-height:1.8}
+.contact-actions{display:flex;justify-content:center;gap:14px;flex-wrap:wrap;margin-top:25px}
+.contact-actions a{padding:15px 25px;border-radius:6px;font-weight:bold}
+.call{background:white;color:var(--green)}
+.whatsapp{background:#25d366;color:white}
+footer{background:#0b2924;color:#dce6e0;text-align:center;padding:28px 15px;font-size:13px;line-height:2}
+footer strong{color:#efbb69}
+.floating{position:fixed;bottom:15px;left:12px;right:12px;z-index:999;display:flex;gap:10px}
+.floating a{flex:1;text-align:center;padding:15px 8px;border-radius:8px;color:white;font-weight:bold;box-shadow:0 4px 15px #0003}
+.float-call{background:#123d35}.float-wa{background:#20bd5a}
+.no-results{text-align:center;padding:35px;color:#68736e;grid-column:1/-1}
+@media(max-width:900px){nav{display:none}.destinations{grid-template-columns:repeat(2,1fr)}.tour-grid{grid-template-columns:repeat(2,1fr)}.features{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:600px){header{padding:0 4%;height:68px}.logo{font-size:17px}.hero{min-height:530px;padding:55px 7%}.hero p{font-size:15px}.section{padding:55px 5%}.destinations{gap:10px}.destination{height:190px}.destination h3{font-size:18px;left:13px;bottom:15px}.tour-grid{grid-template-columns:1fr;gap:18px}.tour-card img{height:225px}.about{grid-template-columns:1fr;gap:25px}.about img{height:260px}.features{gap:10px}.feature{padding:17px 10px}.package-tools input{width:100%}body{padding-bottom:65px}}
 </style>
 </head>
 <body>
 
 <header>
- <a class="logo" href="#home">🏔 HIM <span>SNOW ROUTE</span></a>
- <div class="header-actions">
-  <button class="head-btn" id="searchToggle" aria-label="Search packages">⌕</button>
-  <button class="head-btn" id="menuToggle" aria-label="Open menu">⋮</button>
- </div>
- <nav>
-  <a href="#home">Home</a><a href="#destinations">Places</a>
-  <a href="#packages">Packages</a><a href="#about">About</a><a href="#contact">Contact</a>
- </nav>
- <div class="menu-panel" id="menuPanel">
-  <a href="#home">Home</a>
-  <a href="#destinations">Places</a>
-  <a href="#packages">Tour Packages</a>
-  <a href="#about">About Us</a>
-  <a href="#contact">Contact Us</a>
- </div>
- <div class="search-panel" id="searchPanel">
-  <div class="search-row">
-   <input id="packageSearch" type="search" placeholder="Search Shimla, Manali, Spiti, Kinnaur..." aria-label="Search tour packages">
-   <button id="closeSearch" type="button">Close</button>
-  </div>
- </div>
+<a class="logo" href="#home">🏔 HIM <span>SNOW ROUTE</span></a>
+<nav>
+<a href="#home">Home</a><a href="#destinations">Destinations</a><a href="#packages">Tour Packages</a><a href="#about">About Us</a><a href="#contact">Contact</a>
+</nav>
+<div class="actions">
+<button class="head-btn" id="searchToggle" aria-label="Search">⌕</button>
+<button class="head-btn" id="menuToggle" aria-label="Menu">⋮</button>
+</div>
+<div class="menu-panel" id="menuPanel">
+<a href="#home">Home</a><a href="#destinations">Explore Destinations</a><a href="#packages">All Tour Packages</a><a href="#about">About Us</a><a href="#contact">Contact Us</a>
+</div>
+<div class="search-panel" id="searchPanel">
+<div class="search-row"><input id="packageSearch" type="search" placeholder="Search Shimla, Manali, Spiti..."><button id="closeSearch">Close</button></div>
+</div>
 </header>
 
-<main>
-<div class="hero" id="home">
- <div class="hero-content">
-  <div class="tag">HIMACHAL TRAVEL SERVICE · SINCE 2017</div>
-  <h1>Explore Himachal.<br><span>Feel The Mountains.</span></h1>
-  <p>Beautiful destinations, scenic mountain roads and memorable holidays. Plan your next journey with HIM SNOW ROUTE.</p>
-  <a class="btn gold" href="#packages">Explore Packages ↗</a>
-  <a class="btn white" href="tel:+917018176861">☎ Call Now</a>
-  <p style="font-size:11px;margin-top:18px">Personal travel assistance · Taxi enquiries · Custom tour planning</p>
- </div>
+<section class="hero" id="home">
+<div class="hero-content">
+<div class="eyebrow">WELCOME TO HIMACHAL PRADESH</div>
+<h1>Discover The Magic Of The Himalayas</h1>
+<p>Explore beautiful mountains, peaceful valleys and unforgettable journeys with Him Snow Route. Your Himachal holiday starts here.</p>
+<div class="hero-buttons">
+<a class="btn btn-gold" href="#packages">EXPLORE TOURS</a>
+<a class="btn btn-white" href="https://wa.me/917018176861?text=Hello%20Him%20Snow%20Route%2C%20I%20want%20to%20plan%20a%20tour.">PLAN YOUR TRIP</a>
 </div>
-
-<div class="stats">
- <div class="stat"><b>Since 2017</b><span>Travel service</span></div>
- <div class="stat"><b>15 Tours</b><span>Himachal journeys</span></div>
- <div class="stat"><b>2 Persons</b><span>Prices displayed</span></div>
- <div class="stat"><b>Direct Help</b><span>Call & WhatsApp</span></div>
 </div>
-
-<section id="destinations">
- <div class="heading"><small>DISCOVER HIMACHAL</small><h2>Find Your Favourite Place</h2><p>From popular hill stations to peaceful mountain valleys.</p></div>
- <div class="destinations">
-  <a class="destination" href="#packages"><img src="https://images.unsplash.com/photo-1597074866923-dc0589150358?auto=format&fit=crop&w=600&q=80" alt="Shimla"><b>Shimla</b></a>
-  <a class="destination" href="#packages"><img src="https://images.unsplash.com/photo-1626621341517-bbf3d9990a23?auto=format&fit=crop&w=600&q=80" alt="Manali"><b>Manali</b></a>
-  <a class="destination" href="#packages"><img src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=600&q=80" alt="Kinnaur"><b>Kinnaur</b></a>
-  <a class="destination" href="#packages"><img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=600&q=80" alt="Spiti"><b>Spiti Valley</b></a>
- </div>
 </section>
 
-<section class="packages-section" id="packages">
- <div class="heading"><small>OUR TRAVEL COLLECTION</small><h2>Choose Your Tour Package</h2><p>Search and explore your favourite Himachal tour.</p></div>
- <div class="packages" id="firstTours"></div>
- <div class="packages" id="moreTours" style="margin-top:20px"></div>
- <div class="no-results" id="noResults">Sorry! No matching package found. Try another destination.</div>
- <div class="view-more-wrap"><button id="viewMore" type="button">VIEW MORE TOURS ↓</button></div>
- <div class="price-note">*Prices are indicative estimated totals for 2 persons. Final quotation depends on travel dates, hotel category, vehicle, route, season and availability. Confirm inclusions before booking.</div>
+<section class="section" id="destinations">
+<div class="section-head"><div class="kicker">EXPLORE HIMACHAL</div><h2>Popular Destinations</h2><p>From snowy mountains to beautiful valleys, discover the best of Himachal Pradesh.</p></div>
+<div class="destinations">
+<a class="destination" href="#packages"><img src="https://images.unsplash.com/photo-1626621341517-bbf3d9990a23?auto=format&fit=crop&w=700&q=80" alt="Shimla"><h3>Shimla<span>The Queen of Hills</span></h3></a>
+<a class="destination" href="#packages"><img src="https://images.unsplash.com/photo-1626014303757-9b6c9c1f2f25?auto=format&fit=crop&w=700&q=80" alt="Manali"><h3>Manali<span>Mountain Paradise</span></h3></a>
+<a class="destination" href="#packages"><img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=700&q=80" alt="Spiti"><h3>Spiti Valley<span>Land of High Passes</span></h3></a>
+<a class="destination" href="#packages"><img src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=700&q=80" alt="Kinnaur"><h3>Kinnaur<span>Valleys & Apple Orchards</span></h3></a>
+</div>
 </section>
 
-<section>
- <div class="heading"><small>WHY CHOOSE US</small><h2>Your Journey Matters</h2><p>Helpful travel planning for your Himachal holiday.</p></div>
- <div class="why">
-  <article>🏔️<strong>Local Destinations</strong><p>Explore popular places and beautiful mountain routes.</p></article>
-  <article>🚕<strong>Taxi Enquiries</strong><p>Discuss suitable travel arrangements for your journey.</p></article>
-  <article>🗺️<strong>Custom Itinerary</strong><p>Plan according to your dates and interests.</p></article>
-  <article>🤝<strong>Direct Assistance</strong><p>Talk to us directly by call or WhatsApp.</p></article>
- </div>
+<section class="section packages-section" id="packages">
+<div class="section-head"><div class="kicker">FIND YOUR NEXT ADVENTURE</div><h2>Our Tour Packages</h2><p>Handpicked Himachal journeys with comfortable stays, sightseeing and memorable experiences.</p></div>
+<div class="package-tools">
+<strong>Explore all 15 tours</strong>
+<input id="packageSearchMain" type="search" placeholder="Search tour packages...">
+</div>
+<div class="tour-grid" id="tourGrid"></div>
+<div class="view-wrap"><button class="view-btn" id="viewMore">VIEW MORE TOURS ↓</button></div>
+<p style="text-align:center;color:#888;font-size:12px;margin-top:22px">Prices are indicative for 2 persons. Final rates depend on travel dates, hotel category, availability and inclusions. Confirm before booking.</p>
 </section>
 
-<section class="about" id="about">
- <div>
-  <small style="color:#e9bd62;letter-spacing:2px;font-weight:bold">ABOUT OUR COMPANY</small>
-  <h2>Discover More.<br>Worry Less.</h2>
-  <p>Welcome to HIM SNOW ROUTE. We help travellers discover the beauty of Himachal Pradesh, from Shimla and Manali to Kinnaur and Spiti.</p>
-  <p>Since 2017, our focus has been on helping guests plan their journeys with personal assistance and destination-focused travel planning.</p>
-  <a class="btn gold" href="https://wa.me/917018176861?text=Hello%20HIM%20SNOW%20ROUTE%2C%20help%20me%20plan%20a%20trip" target="_blank">Plan My Trip ↗</a>
- </div>
- <img src="https://images.unsplash.com/photo-1500534623283-312aade485b7?auto=format&fit=crop&w=1000&q=80" alt="Himachal mountain view">
+<section class="section">
+<div class="section-head"><div class="kicker">TRAVEL WITH CONFIDENCE</div><h2>Why Travel With Us?</h2><p>We make your Himachal holiday simple, comfortable and memorable.</p></div>
+<div class="features">
+<div class="feature"><div style="font-size:30px">🏔️</div><b>Local Experience</b><p>Explore Himachal with local travel knowledge.</p></div>
+<div class="feature"><div style="font-size:30px">🚗</div><b>Comfortable Travel</b><p>Convenient travel arrangements for your trip.</p></div>
+<div class="feature"><div style="font-size:30px">🏨</div><b>Stay Options</b><p>Hotel options to suit your travel budget.</p></div>
+<div class="feature"><div style="font-size:30px">🤝</div><b>Personal Support</b><p>Friendly assistance while planning your holiday.</p></div>
+</div>
 </section>
 
-<section>
- <div class="heading"><small>HELP CENTRE</small><h2>Frequently Asked Questions</h2></div>
- <div class="faq">
-  <details><summary>Are the prices for two persons?</summary><p>Yes, the displayed prices are estimated total prices for two persons. Confirm the final quotation before booking.</p></details>
-  <details><summary>Can I customize my tour?</summary><p>Yes. Share your travel dates, destinations and requirements with us on WhatsApp.</p></details>
-  <details><summary>Are meals and entry tickets included?</summary><p>Inclusions depend on the final quotation. Confirm hotel, meals, taxi, permits, tickets and activities before booking.</p></details>
-  <details><summary>Can weather affect mountain travel?</summary><p>Yes. Road conditions, snowfall, weather and local permissions may affect high-altitude routes.</p></details>
- </div>
+<section class="section" id="about">
+<div class="about">
+<img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=1000&q=85" alt="Himalayan mountains">
+<div><div class="kicker">ABOUT HIM SNOW ROUTE</div><h2>Your Journey, Our Passion</h2>
+<p>Welcome to Him Snow Route, your travel partner for exploring the beautiful destinations of Himachal Pradesh. We help travellers plan memorable holidays across Shimla, Manali, Kinnaur, Spiti and more.</p>
+<p>With experience since 2017, our aim is to make every journey comfortable, enjoyable and full of beautiful memories.</p>
+<ul><li>Himachal tour planning</li><li>Family and couple packages</li><li>Taxi and sightseeing assistance</li><li>Customised travel itineraries</li></ul>
+<a class="btn btn-gold" style="margin-top:20px" href="https://wa.me/917018176861">TALK TO US</a>
+</div>
+</div>
 </section>
 
-<section class="contact" id="contact">
- <div class="heading"><small style="color:#e9bd62">LET'S PLAN YOUR TRIP</small><h2 style="color:white">Your Mountain Holiday Starts Here</h2><p style="color:#d1e2dd">Contact us for tour details and booking enquiries.</p></div>
- <div class="contact-number">+91 70181 76861</div>
- <a class="btn blue" href="tel:+917018176861">☎ CALL NOW</a>
- <a class="btn green" href="https://wa.me/917018176861?text=Hello%20HIM%20SNOW%20ROUTE%2C%20I%20want%20to%20plan%20a%20tour." target="_blank">WHATSAPP NOW</a>
- <p style="margin-top:15px">Shimla, Himachal Pradesh, India · Since 2017</p>
+<section class="section">
+<div class="section-head"><div class="kicker">NEED TO KNOW</div><h2>Frequently Asked Questions</h2></div>
+<div class="faq">
+<details><summary>How can I book a tour package?</summary><p>Choose a package and click BOOK NOW. You will be redirected to WhatsApp to discuss your travel dates and booking details.</p></details>
+<details><summary>Are these prices for two persons?</summary><p>Yes, the displayed package prices are indicative totals for two persons unless specified otherwise. Confirm the final quote before booking.</p></details>
+<details><summary>Can I customise my itinerary?</summary><p>Yes. Contact us on WhatsApp to discuss your destinations, travel dates and preferences.</p></details>
+<details><summary>Do you provide taxi services?</summary><p>Contact us to discuss taxi availability, route and travel requirements.</p></details>
+</div>
 </section>
-</main>
 
-<footer><b>HIM SNOW ROUTE</b>Explore Himachal with us.<br>© 2017–2027 HIM SNOW ROUTE. All Rights Reserved.</footer>
+<section class="section contact" id="contact">
+<div class="kicker">LET'S PLAN YOUR HOLIDAY</div>
+<h2>Ready To Explore Himachal?</h2>
+<p>Tell us your travel dates and destination. We will help you plan your journey.</p>
+<div class="contact-actions">
+<a class="call" href="tel:+917018176861">📞 CALL NOW: 70181 76861</a>
+<a class="whatsapp" href="https://wa.me/917018176861?text=Hello%20Him%20Snow%20Route%2C%20I%20want%20to%20plan%20a%20tour.">WHATSAPP US</a>
+</div>
+</section>
 
-<div class="floatbar">
- <a class="call" href="tel:+917018176861">☎ CALL NOW</a>
- <a class="wa" href="https://wa.me/917018176861" target="_blank">WHATSAPP</a>
+<footer>
+<strong>🏔 HIM SNOW ROUTE</strong><br>
+Shimla, Himachal Pradesh, India<br>
+Travel Experiences Since 2017<br>
+Call: +91 70181 76861<br>
+© 2027 HIM SNOW ROUTE. All Rights Reserved.
+</footer>
+
+<div class="floating">
+<a class="float-call" href="tel:+917018176861">📞 CALL NOW</a>
+<a class="float-wa" href="https://wa.me/917018176861?text=Hello%20Him%20Snow%20Route%2C%20I%20want%20to%20book%20a%20tour.">WHATSAPP</a>
 </div>
 
 <script>
 const phone="917018176861";
 const tours=[
-{name:"Shimla – Kufri Escape",days:"3 Days / 2 Nights",price:"₹12,999",img:"photo-1597074866923-dc0589150358",plan:"Day 1: Arrive Shimla, Ridge and Mall Road. Day 2: Kufri, Green Valley and Jakhoo Temple. Day 3: Breakfast and departure."},
-{name:"Manali Mountain Holiday",days:"4 Days / 3 Nights",price:"₹23,999",img:"photo-1626621341517-bbf3d9990a23",plan:"Day 1: Manali arrival and Mall Road. Day 2: Solang Valley and Atal Tunnel area, subject to access. Day 3: Hadimba Temple and Vashisht. Day 4: Departure."},
-{name:"Shimla – Manali Grand Tour",days:"6 Days / 5 Nights",price:"₹18,000",img:"photo-1501785888041-af3ef285b470",plan:"Day 1: Arrive Shimla. Day 2: Kufri sightseeing. Day 3: Transfer to Manali. Day 4: Solang Valley. Day 5: Manali local sightseeing. Day 6: Departure.",special:"₹9,000 per person"},
-{name:"Kinnaur – Kalpa Discovery",days:"6 Days / 5 Nights",price:"₹29,999",img:"photo-1464822759023-fed622ff2c3b",plan:"Day 1: Shimla to Sarahan. Day 2: Sarahan to Sangla. Day 3: Chitkul visit. Day 4: Kalpa transfer. Day 5: Kalpa and Roghi. Day 6: Return."},
-{name:"Spiti Valley Adventure",days:"8 Days / 7 Nights",price:"₹59,999",img:"photo-1500530855697-b586d89ba3ee",plan:"Day 1: Shimla to Kalpa. Day 2: Kalpa to Tabo. Day 3: Tabo to Kaza. Day 4: Key Monastery and Kibber. Day 5: Langza, Hikkim and Komic. Day 6: Kaza local. Day 7: Return journey. Day 8: Departure."},
-{name:"Kullu – Manali Explorer",days:"5 Days / 4 Nights",price:"₹39,999",img:"photo-1470770841072-f978cf4d019e",plan:"Day 1: Manali arrival. Day 2: Solang Valley. Day 3: Kullu sightseeing. Day 4: Manali local sightseeing. Day 5: Departure."},
-{name:"Chail – Mashobra Retreat",days:"3 Days / 2 Nights",price:"₹19,999",img:"photo-1448375240586-882707db888b",plan:"Day 1: Shimla arrival. Day 2: Chail Palace and Mashobra. Day 3: Naldehra and departure."},
-{name:"Jibhi – Tirthan Valley",days:"4 Days / 3 Nights",price:"₹17,999",img:"photo-1472396961693-142e6e269027",plan:"Day 1: Jibhi arrival. Day 2: Jibhi waterfall and village. Day 3: Tirthan Valley exploration. Day 4: Departure."},
-{name:"Dalhousie – Khajjiar",days:"5 Days / 4 Nights",price:"₹31,999",img:"photo-1500534623283-312aade485b7",plan:"Day 1: Dalhousie arrival. Day 2: Local sightseeing. Day 3: Khajjiar excursion. Day 4: Chamera Lake area. Day 5: Departure."},
-{name:"Himachal Grand Tour",days:"10 Days / 9 Nights",price:"₹74,999",img:"photo-1469474968028-56623f02e42e",plan:"Day 1: Shimla arrival. Day 2: Kufri. Day 3: Manali transfer. Day 4: Solang Valley. Day 5: Kullu. Day 6: Dharamshala. Day 7: Local sightseeing. Day 8: Dalhousie. Day 9: Khajjiar. Day 10: Departure."},
-{name:"Shimla Weekend Escape",days:"2 Days / 1 Night",price:"₹12,999",img:"photo-1518005020951-eccb494ad742",plan:"Day 1: Shimla Mall Road and Ridge. Day 2: Kufri sightseeing and departure."},
-{name:"Dharamshala – McLeodganj",days:"4 Days / 3 Nights",price:"₹24,999",img:"photo-1501785888041-af3ef285b470",plan:"Day 1: Dharamshala arrival. Day 2: McLeodganj and Bhagsu Nag. Day 3: Dal Lake and local sightseeing. Day 4: Departure."},
-{name:"Sangla – Chitkul Journey",days:"5 Days / 4 Nights",price:"₹33,999",img:"photo-1464822759023-fed622ff2c3b",plan:"Day 1: Shimla to Sarahan. Day 2: Sarahan to Sangla. Day 3: Chitkul visit. Day 4: Sangla sightseeing. Day 5: Return journey."},
-{name:"Tirthan Nature Escape",days:"3 Days / 2 Nights",price:"₹18,999",img:"photo-1448375240586-882707db888b",plan:"Day 1: Tirthan arrival. Day 2: Valley exploration and nature walk. Day 3: Departure."},
-{name:"Kasauli – Solan Holiday",days:"3 Days / 2 Nights",price:"₹17,999",img:"photo-1470770841072-f978cf4d019e",plan:"Day 1: Kasauli arrival. Day 2: Mall Road and Gilbert Trail. Day 3: Solan sightseeing and departure."}
+{n:"Shimla – Kufri Escape",d:"3 Days / 2 Nights",p:"₹12,999",tag:"POPULAR",img:"https://images.unsplash.com/photo-1626621341517-bbf3d9990a23?auto=format&fit=crop&w=800&q=80",desc:"Enjoy Shimla town, Kufri and beautiful mountain views.",it:["Day 1: Arrival in Shimla, Mall Road and Ridge.","Day 2: Kufri sightseeing, Jakhu Temple and local market.","Day 3: Breakfast and departure."]},
+{n:"Manali Mountain Holiday",d:"4 Days / 3 Nights",p:"₹23,999",tag:"BEST SELLER",img:"https://images.unsplash.com/photo-1626014303757-9b6c9c1f2f25?auto=format&fit=crop&w=800&q=80",desc:"A refreshing holiday among Manali's beautiful valleys.",it:["Day 1: Arrival in Manali and local sightseeing.","Day 2: Solang Valley excursion, subject to weather.","Day 3: Naggar / Kullu sightseeing.","Day 4: Breakfast and departure."]},
+{n:"Shimla – Manali Special",d:"6 Days / 5 Nights",p:"₹18,000",tag:"₹9,000 PER PERSON",img:"https://images.unsplash.com/photo-1506905925346-21bda4d32df4?auto=format&fit=crop&w=800&q=80",desc:"A memorable Shimla and Manali holiday for two persons.",it:["Day 1: Arrival and Shimla local sightseeing.","Day 2: Kufri and nearby attractions.","Day 3: Travel to Manali via Kullu.","Day 4: Manali local sightseeing.","Day 5: Solang Valley excursion.","Day 6: Departure after breakfast."]},
+{n:"Kinnaur – Kalpa Journey",d:"6 Days / 5 Nights",p:"₹29,999",tag:"SCENIC ROUTE",img:"https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=800&q=80",desc:"Discover the scenic landscapes and mountain villages of Kinnaur.",it:["Day 1: Shimla to Sarahan.","Day 2: Sarahan to Sangla.","Day 3: Chitkul excursion and return to Sangla.","Day 4: Sangla to Kalpa.","Day 5: Kalpa local sightseeing.","Day 6: Return journey."]},
+{n:"Spiti Valley Adventure",d:"8 Days / 7 Nights",p:"₹59,999",tag:"ADVENTURE",img:"https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=800&q=80",desc:"Explore the dramatic landscapes and remote villages of Spiti.",it:["Day 1: Shimla to Kalpa.","Day 2: Kalpa to Tabo.","Day 3: Tabo to Kaza.","Day 4: Key Monastery and Kibber.","Day 5: Langza, Hikkim and Komic.","Day 6: Kaza to Chandratal route, subject to road access.","Day 7: Return route stay.","Day 8: Departure."]},
+{n:"Kullu – Manali Explorer",d:"5 Days / 4 Nights",p:"₹39,999",tag:"FAMILY FAVOURITE",img:"https://images.unsplash.com/photo-1500534623283-312aade485b7?auto=format&fit=crop&w=800&q=80",desc:"A relaxed holiday with Kullu valley and Manali highlights.",it:["Day 1: Arrival in Manali.","Day 2: Manali local sightseeing.","Day 3: Solang Valley.","Day 4: Kullu valley sightseeing.","Day 5: Departure."]},
+{n:"Chail – Mashobra Retreat",d:"3 Days / 2 Nights",p:"₹19,999",tag:"PEACEFUL ESCAPE",img:"https://images.unsplash.com/photo-1448375240586-882707db888b?auto=format&fit=crop&w=800&q=80",desc:"Enjoy peaceful forests, mountain roads and relaxing stays.",it:["Day 1: Arrival in Shimla and transfer to Chail.","Day 2: Chail Palace and Mashobra sightseeing.","Day 3: Breakfast and departure."]},
+{n:"Jibhi – Tirthan Valley",d:"4 Days / 3 Nights",p:"₹17,999",tag:"NATURE",img:"https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=800&q=80",desc:"A peaceful nature escape with rivers, forests and village walks.",it:["Day 1: Arrival in Jibhi.","Day 2: Jibhi waterfall and local village.","Day 3: Tirthan Valley sightseeing.","Day 4: Departure."]},
+{n:"Dalhousie – Khajjiar",d:"5 Days / 4 Nights",p:"₹31,999",tag:"HILL STATION",img:"https://images.unsplash.com/photo-1470770841072-f978cf4d019e?auto=format&fit=crop&w=800&q=80",desc:"Explore colonial charm, green meadows and mountain views.",it:["Day 1: Arrival in Dalhousie.","Day 2: Dalhousie local sightseeing.","Day 3: Khajjiar excursion.","Day 4: Nearby sightseeing and leisure.","Day 5: Departure."]},
+{n:"Himachal Grand Tour",d:"10 Days / 9 Nights",p:"₹74,999",tag:"LONG HOLIDAY",img:"https://images.unsplash.com/photo-1464278533981-50106e6176b1?auto=format&fit=crop&w=800&q=80",desc:"A longer holiday covering some of Himachal's best-known places.",it:["Day 1: Arrival in Shimla.","Day 2: Shimla and Kufri.","Day 3: Transfer to Manali.","Day 4: Manali local sightseeing.","Day 5: Solang Valley.","Day 6: Kullu sightseeing.","Day 7: Transfer towards Dharamshala.","Day 8: Dharamshala and McLeodganj.","Day 9: Leisure and local exploration.","Day 10: Departure."]},
+{n:"Shimla Weekend Getaway",d:"2 Days / 1 Night",p:"₹12,999",tag:"WEEKEND",img:"https://images.unsplash.com/photo-1500534314209-a25ddb2bd429?auto=format&fit=crop&w=800&q=80",desc:"A short break in the Queen of Hills.",it:["Day 1: Arrival, Ridge, Mall Road and Jakhu Temple.","Day 2: Kufri visit and departure."]},
+{n:"Dharamshala – McLeodganj",d:"4 Days / 3 Nights",p:"₹24,999",tag:"CULTURE & NATURE",img:"https://images.unsplash.com/photo-1511497584788-876760111969?auto=format&fit=crop&w=800&q=80",desc:"Discover monasteries, mountain views and peaceful cafes.",it:["Day 1: Arrival in Dharamshala.","Day 2: McLeodganj and Bhagsunag.","Day 3: Monastery and local sightseeing.","Day 4: Departure."]},
+{n:"Sangla – Chitkul Escape",d:"5 Days / 4 Nights",p:"₹33,999",tag:"HIDDEN HIMACHAL",img:"https://images.unsplash.com/photo-1501785888041-af3ef285b470?auto=format&fit=crop&w=800&q=80",desc:"Experience the beautiful villages and mountain scenery of Kinnaur.",it:["Day 1: Shimla to Sarahan.","Day 2: Sarahan to Sangla.","Day 3: Chitkul excursion.","Day 4: Sangla local sightseeing.","Day 5: Return journey."]},
+{n:"Tirthan Nature Escape",d:"3 Days / 2 Nights",p:"₹18,999",tag:"SLOW TRAVEL",img:"https://images.unsplash.com/photo-1472396961693-142e6e269027?auto=format&fit=crop&w=800&q=80",desc:"Slow down and enjoy the natural beauty of Tirthan Valley.",it:["Day 1: Arrival in Tirthan Valley.","Day 2: Riverside time and village exploration.","Day 3: Breakfast and departure."]},
+{n:"Kasauli – Solan Holiday",d:"3 Days / 2 Nights",p:"₹17,999",tag:"RELAXING TRIP",img:"https://images.unsplash.com/photo-1500534623283-312aade485b7?auto=format&fit=crop&w=800&q=80",desc:"Enjoy a relaxing break in the hills around Kasauli and Solan.",it:["Day 1: Arrival in Kasauli.","Day 2: Kasauli sightseeing and Solan visit.","Day 3: Breakfast and departure."]}
 ];
 
-const first=document.getElementById("firstTours");
-const more=document.getElementById("moreTours");
-const moreButton=document.getElementById("viewMore");
-const search=document.getElementById("packageSearch");
-const noResults=document.getElementById("noResults");
-
-function makeCard(t,i){
- const card=document.createElement("article");
- card.className="card";
- const image=document.createElement("img");
- image.src="https://images.unsplash.com/"+t.img+"?auto=format&fit=crop&w=850&q=80";
- image.alt=t.name;image.loading="lazy";
- const body=document.createElement("div");body.className="card-body";
- const title=document.createElement("h3");title.textContent=(i+1)+". "+t.name;
- const duration=document.createElement("div");duration.className="duration";duration.textContent=t.days;
- const priceLine=document.createElement("div");priceLine.className="price-line";
- const price=document.createElement("div");price.className="price";price.textContent=t.price;
- const small=document.createElement("small");small.textContent=t.special||"Estimated total for 2 persons";price.appendChild(small);
- const persons=document.createElement("div");persons.className="for-two";persons.textContent="FOR 2 PERSONS";
- priceLine.append(price,persons);
- const details=document.createElement("details");
- const summary=document.createElement("summary");summary.textContent="VIEW DAY-WISE ITINERARY +";
- const plan=document.createElement("p");plan.textContent=t.plan;details.append(summary,plan);
- const link=document.createElement("a");link.className="btn green";link.textContent="BOOK NOW";
- link.href="https://wa.me/"+phone+"?text="+encodeURIComponent("Hello HIM SNOW ROUTE, I want to book "+t.name+". Please share availability and final price.");
- link.target="_blank";link.rel="noopener";
- body.append(title,duration,priceLine,details,link);
- card.append(image,body);return card;
+let showAll=false;
+let currentQuery="";
+const grid=document.getElementById("tourGrid");
+function makeCard(t){
+const message=encodeURIComponent("Hello Him Snow Route, I am interested in "+t.n+" ("+t.d+"). Please share availability and final price for 2 persons.");
+return `<article class="tour-card">
+<img src="${t.img}" alt="${t.n}" loading="lazy">
+<div class="tour-body">
+<div class="tag">${t.tag}</div>
+<h3>${t.n}</h3>
+<div class="meta">📅 ${t.d} &nbsp; | &nbsp; 👥 2 Persons</div>
+<div class="price">${t.p} <small>/ package for 2</small></div>
+<p>${t.desc}</p>
+<details class="itinerary"><summary>VIEW DAY-WISE ITINERARY +</summary><ul>${t.it.map(day=>`<li>${day}</li>`).join("")}</ul></details>
+<a class="book-btn" href="https://wa.me/${phone}?text=${message}" target="_blank">BOOK NOW ON WHATSAPP →</a>
+</div></article>`;
 }
-
 function renderTours(){
- const q=search.value.trim().toLowerCase();
- first.innerHTML="";more.innerHTML="";
- const filtered=tours.filter(t=>(t.name+" "+t.days+" "+t.price+" "+t.plan).toLowerCase().includes(q));
- if(q){
-  filtered.forEach((t)=>first.appendChild(makeCard(t,tours.indexOf(t))));
-  moreButton.style.display="none";
-  noResults.style.display=filtered.length?"none":"block";
-  return;
- }
- filtered.forEach((t,i)=>(i<5?first:more).appendChild(makeCard(t,i)));
- moreButton.style.display=filtered.length>5?"inline-block":"none";
- moreButton.textContent="VIEW MORE TOURS ↓";
- more.classList.remove("show");
- noResults.style.display="none";
+const q=currentQuery.trim().toLowerCase();
+const filtered=tours.filter(t=>(t.n+" "+t.d+" "+t.p+" "+t.desc+" "+t.it.join(" ")).toLowerCase().includes(q));
+const shown=q?filtered:(showAll?filtered:filtered.slice(0,5));
+grid.innerHTML=shown.length?shown.map(makeCard).join(""):`<div class="no-results">No packages found. Try Shimla, Manali, Kinnaur or Spiti.</div>`;
+document.getElementById("viewMore").style.display=(!q&&filtered.length>5)?"inline-block":"none";
+document.getElementById("viewMore").textContent=showAll?"SHOW LESS ↑":"VIEW MORE TOURS ↓";
 }
-search.addEventListener("input",renderTours);
-moreButton.addEventListener("click",()=>{
- const opened=more.classList.toggle("show");
- moreButton.textContent=opened?"SHOW LESS ↑":"VIEW MORE TOURS ↓";
- if(opened)more.scrollIntoView({behavior:"smooth",block:"start"});
-});
-
+document.getElementById("viewMore").addEventListener("click",()=>{showAll=!showAll;renderTours();if(!showAll)document.getElementById("packages").scrollIntoView();});
+function updateSearch(value){
+currentQuery=value;
+document.getElementById("packageSearch").value=value;
+document.getElementById("packageSearchMain").value=value;
+renderTours();
+}
+document.getElementById("packageSearch").addEventListener("input",e=>updateSearch(e.target.value));
+document.getElementById("packageSearchMain").addEventListener("input",e=>updateSearch(e.target.value));
 const searchPanel=document.getElementById("searchPanel");
 document.getElementById("searchToggle").addEventListener("click",()=>{
- searchPanel.classList.toggle("open");
- if(searchPanel.classList.contains("open"))setTimeout(()=>search.focus(),100);
+searchPanel.classList.toggle("open");
+document.getElementById("menuPanel").classList.remove("open");
+if(searchPanel.classList.contains("open"))setTimeout(()=>document.getElementById("packageSearch").focus(),100);
 });
-document.getElementById("closeSearch").addEventListener("click",()=>{
- searchPanel.classList.remove("open");
-});
+document.getElementById("closeSearch").addEventListener("click",()=>searchPanel.classList.remove("open"));
 document.getElementById("menuToggle").addEventListener("click",()=>{
- document.getElementById("menuPanel").classList.toggle("open");
+document.getElementById("menuPanel").classList.toggle("open");
+searchPanel.classList.remove("open");
 });
-document.querySelectorAll(".menu-panel a").forEach(a=>a.addEventListener("click",()=>{
- document.getElementById("menuPanel").classList.remove("open");
-}));
-document.addEventListener("click",e=>{
- if(!e.target.closest("#menuToggle")&&!e.target.closest("#menuPanel")){
-  document.getElementById("menuPanel").classList.remove("open");
- }
-});
+document.querySelectorAll(".menu-panel a").forEach(a=>a.addEventListener("click",()=>document.getElementById("menuPanel").classList.remove("open")));
 renderTours();
 </script>
 </body>
